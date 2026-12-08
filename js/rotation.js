@@ -43,32 +43,53 @@ function shuffled(list, random) {
   return out;
 }
 
-// How many times two neighbours share a drawer (including the join to the previous cycle).
-function clashes(order, prevDrawer) {
-  let n = order[0].drawer === prevDrawer ? 1 : 0;
-  for (let i = 1; i < order.length; i++) {
-    if (order[i].drawer === order[i - 1].drawer) n++;
+// One cycle = every story once, with no two neighbours from the same drawer.
+// Shuffling and hoping stops working once the bank is large (with 100 stories a
+// random shuffle almost never comes out clean), so the order is built one night
+// at a time: pick a random drawer other than last night's, then a random story
+// from it. If one drawer holds more than half of what is left, it has to go
+// next, or its stories would end up side by side at the end.
+function buildOnce(sorted, random, prevDrawer) {
+  const piles = new Map(); // drawer -> its stories, shuffled
+  for (const story of shuffled(sorted, random)) {
+    if (!piles.has(story.drawer)) piles.set(story.drawer, []);
+    piles.get(story.drawer).push(story);
   }
-  return n;
+  const drawers = [...piles.keys()].sort();
+  const order = [];
+  let last = prevDrawer;
+  for (let left = sorted.length; left > 0; left--) {
+    const open = drawers.filter((d) => d !== last && piles.get(d).length > 0);
+    if (!open.length) return null; // dead end: only last night's drawer has stories left
+    const biggest = open.reduce((a, b) => (piles.get(b).length > piles.get(a).length ? b : a));
+    const mustTake = piles.get(biggest).length * 2 > left;
+    // Weight each drawer by how many stories it still holds, so drawers empty out evenly.
+    let pick = biggest;
+    if (!mustTake) {
+      let roll = random() * open.reduce((sum, d) => sum + piles.get(d).length, 0);
+      for (const d of open) {
+        roll -= piles.get(d).length;
+        if (roll < 0) {
+          pick = d;
+          break;
+        }
+      }
+    }
+    order.push(piles.get(pick).pop());
+    last = pick;
+  }
+  return order;
 }
 
-const MAX_ATTEMPTS = 20000;
+const MAX_ATTEMPTS = 500;
 
-// One cycle = every story once. Keep shuffling (with a seed that depends only on
-// the cycle number and the attempt) until no two neighbours share a drawer.
 function buildCycle(sorted, cycle, prevDrawer) {
-  let best = null;
-  let bestClashes = Infinity;
   for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
-    const order = shuffled(sorted, rng(cycle * 100003 + attempt * 7919 + 17));
-    const c = clashes(order, prevDrawer);
-    if (c === 0) return order;
-    if (c < bestClashes) {
-      best = order;
-      bestClashes = c;
-    }
+    const order = buildOnce(sorted, rng(cycle * 100003 + attempt * 7919 + 17), prevDrawer);
+    if (order) return order;
   }
-  return best; // only reachable if the story bank makes a clean order impossible
+  // Only reachable if a clean order is impossible (for example a one-drawer bank).
+  return shuffled(sorted, rng(cycle * 100003 + 17));
 }
 
 const cache = new WeakMap();

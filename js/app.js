@@ -8,6 +8,10 @@ const DRAWERS = {
   traditions: 'Traditions',
   folklore: 'Folklore',
   everyday: 'Everyday Sweden',
+  inventors: 'Inventors and Explorers',
+  nature: 'Nature and Animals',
+  regions: 'Regions',
+  food: 'Food',
 };
 
 const SCREENS = ['home', 'story', 'passport', 'settings'];

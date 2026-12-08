@@ -33,13 +33,22 @@ function simulate(label, stories, nights, show) {
   return failures;
 }
 
+// A bank shaped like the full 100-story app: 8 drawers of uneven size.
+const big = [];
+for (const [drawer, count] of [['history', 14], ['traditions', 12], ['folklore', 12], ['everyday', 12], ['inventors', 12], ['nature', 14], ['regions', 12], ['food', 12]]) {
+  for (let i = 1; i <= count; i++) big.push({ id: `${drawer}-${i}`, drawer });
+}
+
 let failed = 0;
+failed += simulate('100-story stand-in, 10 years', big, 3650, false);
+failed += simulate('lopsided bank (7 of 14 in one drawer), 10 years', [...Array(7)].map((_, i) => ({ id: `a-${i}`, drawer: 'a' })).concat([...Array(7)].map((_, i) => ({ id: `x-${i}`, drawer: 'bcd'[i % 3] }))), 3650, false);
 console.log(`Stand-in bank of ${standIn.length} stories, 30 nights:`);
 failed += simulate('stand-in bank, 30 nights', standIn, 30, true);
 failed += simulate('stand-in bank, 10 years', standIn, 3650, false);
 if (real.length >= 2) {
   console.log(`Real stories.json (${real.length} stories), 30 nights:`);
   failed += simulate('real stories.json, 30 nights', real, 30, real.length >= 14);
+  failed += simulate('real stories.json, 10 years', real, 3650, false);
 }
 
 // Same inputs must always give the same story, or the two phones would disagree.
