@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1B2440">
+  <meta name="color-scheme" content="dark">
+  <title>Godnatt Sverige</title>
+  <meta name="description" content="A new piece of Sweden every bedtime.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <!-- iPhone: the Home Screen icon, and "open like an app" with no browser bars -->
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Godnatt">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="preload" href="fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+
+  <main id="app">
+
+    <!-- HOME -->
+    <section id="screen-home" class="screen" hidden>
+      <svg class="scene" viewBox="0 0 320 170" role="img" aria-label="A red cottage in the snow at night">
+        <circle cx="258" cy="38" r="17" fill="#F4F1EA" opacity=".9"/>
+        <circle cx="265" cy="33" r="15" fill="#1B2440"/>
+        <g fill="#F4F1EA" opacity=".7">
+          <circle cx="40" cy="30" r="1.4"/><circle cx="96" cy="16" r="1.1"/><circle cx="150" cy="42" r="1.3"/>
+          <circle cx="205" cy="20" r="1"/><circle cx="296" cy="78" r="1.2"/><circle cx="22" cy="82" r="1"/>
+        </g>
+        <path d="M0 150 Q80 128 160 142 T320 136 V170 H0Z" fill="#F4F1EA" opacity=".92"/>
+        <path d="M34 148 l12-34 12 34z M52 150 l10-26 10 26z" fill="#22304f"/>
+        <rect x="118" y="92" width="92" height="52" fill="#8E2A1E"/>
+        <path d="M110 94 L164 58 L218 94Z" fill="#6f2017"/>
+        <path d="M110 94 L164 58 L218 94" fill="none" stroke="#F4F1EA" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="186" y="60" width="10" height="20" fill="#6f2017"/>
+        <rect x="132" y="106" width="22" height="22" fill="#E8A33D" stroke="#F4F1EA" stroke-width="3"/>
+        <path d="M143 106v22M132 117h22" stroke="#F4F1EA" stroke-width="2"/>
+        <rect x="172" y="108" width="20" height="36" fill="#22304f" stroke="#F4F1EA" stroke-width="3"/>
+      </svg>
+
+      <p class="eyebrow">Godnatt Sverige</p>
+      <h1 id="tonight-drawer" tabindex="-1">Ikväll</h1>
+      <p class="hook">A new piece of Sweden every bedtime.</p>
+
+      <a class="btn btn-primary" id="read-btn" href="#story">Läs för oss</a>
+      <p class="btn-caption">Read to us</p>
+
+      <p class="nudge" id="names-nudge" hidden>
+        <a href="#settings">Add the kids' names</a> so the story is about them.
+      </p>
+
+      <nav class="home-nav" aria-label="More">
+        <a class="btn btn-quiet" href="#passport">Passport</a>
+        <a class="btn btn-quiet" href="#settings">Settings</a>
+      </nav>
+    </section>
+
+    <!-- STORY -->
+    <section id="screen-story" class="screen" hidden>
+      <header class="bar">
+        <a class="back" href="#home" aria-label="Back to home">‹ Home</a>
+        <span class="bar-label" id="story-drawer"></span>
+      </header>
+      <h1 id="story-title" tabindex="-1"></h1>
+      <article id="story-body" class="story"></article>
+      <div class="ending">
+        <p class="word-moment" id="story-word-moment"></p>
+        <p class="godnatt" id="story-godnatt"></p>
+        <button class="btn btn-primary" id="done-btn" type="button">Done</button>
+        <p class="btn-caption">Stamps tonight's page in the passport</p>
+      </div>
+    </section>
+
+    <!-- PASSPORT -->
+    <section id="screen-passport" class="screen" hidden>
+      <header class="bar">
+        <a class="back" href="#home" aria-label="Back to home">‹ Home</a>
+      </header>
+      <h1 id="passport-title" tabindex="-1">Sweden Passport</h1>
+      <p class="hook" id="passport-count"></p>
+      <ul class="stamps" id="stamps"></ul>
+      <p class="empty" id="passport-empty" hidden>No stamps yet. Finish tonight's story to earn the first one.</p>
+    </section>
+
+    <!-- SETTINGS -->
+    <section id="screen-settings" class="screen" hidden>
+      <header class="bar">
+        <a class="back" href="#home" aria-label="Back to home">‹ Home</a>
+      </header>
+      <h1 id="settings-title" tabindex="-1">Settings</h1>
+      <form id="names-form" class="form" autocomplete="off">
+        <p class="hook">Who are tonight's heroes? Names stay on this phone only.</p>
+        <label for="name-kid1">Oldest (gets the lead role)</label>
+        <input id="name-kid1" name="kid1" type="text" maxlength="30" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="next">
+        <label for="name-kid2">Second</label>
+        <input id="name-kid2" name="kid2" type="text" maxlength="30" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="next">
+        <label for="name-kid3">Third</label>
+        <input id="name-kid3" name="kid3" type="text" maxlength="30" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="done">
+        <button class="btn btn-primary" type="submit">Save names</button>
+        <p class="status" id="names-status" role="status"></p>
+      </form>
+
+      <div class="form voice-settings">
+        <h2>Voice</h2>
+        <p class="hint">Tap any amber word in a story to hear it in Swedish.</p>
+        <button class="btn btn-quiet" id="voice-test" type="button">Test the Swedish voice</button>
+        <p class="status" id="voice-status" role="status"></p>
+      </div>
+    </section>
+
+    <p class="load-error" id="load-error" role="alert" hidden>The stories could not be loaded. Check the connection once, then try again.</p>
+  </main>
+
+  <!-- Word card: opens when a Swedish word is tapped -->
+  <div class="word-card" id="word-card" role="dialog" aria-labelledby="word-sv" hidden>
+    <div class="word-card-text">
+      <p class="word-sv" id="word-sv" lang="sv"></p>
+      <p class="word-en" id="word-en"></p>
+      <p class="word-say" id="word-say"></p>
+      <p class="word-tip" id="word-tip" hidden></p>
+    </div>
+    <div class="word-card-actions">
+      <button class="btn btn-quiet" id="word-again" type="button" aria-label="Hear it again">🔊</button>
+      <button class="btn btn-quiet" id="word-close" type="button">Close</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

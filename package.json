@@ -1,0 +1,8 @@
+{
+  "name": "godnatt-sverige",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/rotation.test.mjs && node tests/render.test.mjs && node tests/precache.test.mjs && node tests/wordcount.mjs"
+  }
+}

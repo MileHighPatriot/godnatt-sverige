@@ -1,0 +1,341 @@
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../fonts/nunito-var.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+}
+
+:root {
+  --night: #1B2440;
+  --night-deep: #141b31;
+  --night-lift: #26315a;
+  --amber: #E8A33D;
+  --snow: #F4F1EA;
+  --falu: #8E2A1E;
+  --birch: #C9BFA8;
+  --heading: "Fraunces", Georgia, serif;
+  --body: "Nunito", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  background: var(--night);
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: linear-gradient(var(--night-deep), var(--night) 45%);
+  color: var(--snow);
+  font-family: var(--body);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Faint, slow snowfall behind everything. Stops for anyone who asks for less motion. */
+.snow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: .35;
+  background-image:
+    radial-gradient(1.5px 1.5px at 20px 30px, var(--snow) 50%, transparent 51%),
+    radial-gradient(1px 1px at 90px 120px, var(--snow) 50%, transparent 51%),
+    radial-gradient(2px 2px at 150px 70px, var(--snow) 50%, transparent 51%),
+    radial-gradient(1px 1px at 60px 180px, var(--snow) 50%, transparent 51%);
+  background-size: 200px 240px;
+  animation: snowfall 40s linear infinite;
+}
+@keyframes snowfall { to { background-position: 0 240px; } }
+@media (prefers-reduced-motion: reduce) { .snow { animation: none; } }
+
+#app {
+  position: relative;
+  max-width: 34rem;
+  margin: 0 auto;
+  padding:
+    calc(1.25rem + env(safe-area-inset-top))
+    calc(1.25rem + env(safe-area-inset-right))
+    calc(2rem + env(safe-area-inset-bottom))
+    calc(1.25rem + env(safe-area-inset-left));
+}
+
+h1 {
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: clamp(1.9rem, 8vw, 2.6rem);
+  line-height: 1.15;
+  margin: 0 0 .5rem;
+  text-wrap: balance;
+}
+h1:focus { outline: none; }
+
+a { color: var(--amber); }
+
+:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.hook, .btn-caption, .nudge, .empty, .status { color: var(--birch); }
+.hook { margin: 0 0 1.5rem; }
+
+/* Buttons */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.5rem;
+  padding: .75rem 1.5rem;
+  border: 0;
+  border-radius: 1rem;
+  font: 800 1.125rem var(--body);
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-primary {
+  width: 100%;
+  min-height: 4.5rem;
+  background: var(--amber);
+  color: var(--night-deep);
+  font-family: var(--heading);
+  font-weight: 700;
+  font-size: 1.6rem;
+  box-shadow: 0 0 2.5rem rgb(232 163 61 / .22);
+}
+.btn-primary:active { transform: translateY(1px); }
+.btn-quiet {
+  background: var(--night-lift);
+  color: var(--snow);
+}
+.btn-caption {
+  margin: .6rem 0 0;
+  text-align: center;
+  font-size: .95rem;
+}
+
+/* Home */
+#screen-home { text-align: center; }
+.scene {
+  display: block;
+  width: 100%;
+  max-width: 22rem;
+  margin: 0 auto 1rem;
+}
+.eyebrow {
+  margin: 0 0 .25rem;
+  color: var(--amber);
+  font-weight: 800;
+  font-size: .85rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.nudge { margin: 1.5rem 0 0; }
+.home-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .75rem;
+  margin-top: 2rem;
+}
+
+/* Top bar on inner screens */
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding-right: 1rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.bar-label {
+  color: var(--birch);
+  font-size: .85rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+/* Story: big warm text for reading aloud in a dark room */
+.story {
+  font-size: clamp(1.3rem, 5.4vw, 1.5rem);
+  line-height: 1.75;
+}
+.story { margin-top: 1.25rem; }
+.story p { margin: 0 0 1.25em; }
+
+.word {
+  display: inline;
+  margin: 0;
+  padding: .1em .12em;
+  border: 0;
+  border-bottom: 2px dotted var(--amber);
+  border-radius: .35em .35em 0 0;
+  background: rgb(232 163 61 / .14);
+  color: var(--amber);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.word[aria-expanded="true"] { background: rgb(232 163 61 / .3); }
+
+.ending {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  padding-bottom: 7rem; /* room to scroll Done clear of the word card */
+  border-top: 1px solid var(--night-lift);
+  text-align: center;
+}
+.word-moment {
+  margin: 0 0 1.5rem;
+  font-size: 1.25rem;
+}
+.godnatt {
+  margin: 0 0 2rem;
+  color: var(--amber);
+  font-family: var(--heading);
+  font-style: italic;
+  font-size: 1.9rem;
+}
+
+/* Word card */
+.word-card {
+  position: fixed;
+  z-index: 10;
+  left: 50%;
+  bottom: calc(.75rem + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: min(32rem, calc(100% - 1.5rem));
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1rem 1rem 1.25rem;
+  border: 1px solid var(--amber);
+  border-radius: 1.25rem;
+  background: var(--night-deep);
+  box-shadow: 0 .5rem 2rem rgb(0 0 0 / .5);
+}
+.word-card[hidden] { display: none; }
+.word-card-text { flex: 1; min-width: 0; }
+.word-card p { margin: 0; }
+.word-sv {
+  color: var(--amber);
+  font-family: var(--heading);
+  font-weight: 700;
+  font-size: 1.8rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.word-en { font-weight: 700; }
+.word-say { color: var(--birch); font-size: .95rem; }
+
+/* Passport */
+.stamps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: 1rem;
+}
+.stamp {
+  padding: 1rem .5rem;
+  border: 2px dashed var(--falu);
+  border-radius: 1rem;
+  background: rgb(142 42 30 / .16);
+  text-align: center;
+  transform: rotate(var(--tilt, 0deg));
+}
+.stamp:nth-child(3n + 1) { --tilt: -1.5deg; }
+.stamp:nth-child(3n + 2) { --tilt: 1deg; }
+.stamp-emoji {
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  margin: 0 auto .5rem;
+  border: 3px solid var(--falu);
+  border-radius: 50%;
+  font-size: 2rem;
+  line-height: 1;
+}
+.stamp-label {
+  display: block;
+  font-family: var(--heading);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.stamp-date {
+  display: block;
+  color: var(--birch);
+  font-size: .85rem;
+}
+.stamp.is-new { border-style: solid; border-color: var(--amber); }
+
+/* Settings */
+.form label {
+  display: block;
+  margin: 1rem 0 .35rem;
+  font-weight: 800;
+}
+.form input {
+  display: block;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: .5rem 1rem;
+  border: 2px solid var(--night-lift);
+  border-radius: .85rem;
+  background: var(--night-deep);
+  color: var(--snow);
+  font: 700 1.25rem var(--body); /* 16px or more stops iOS zooming in on focus */
+}
+.form input:focus { border-color: var(--amber); outline: none; }
+.form .btn { margin-top: 1.75rem; }
+.status { min-height: 1.6em; margin: .75rem 0 0; text-align: center; }
+
+.load-error {
+  margin-top: 2rem;
+  padding: 1rem;
+  border: 1px solid var(--falu);
+  border-radius: 1rem;
+  text-align: center;
+}
+
+[hidden] { display: none !important; }
+
+/* Word card extras */
+.word-card-actions { display: flex; flex-direction: column; gap: .5rem; }
+.word-card-actions .btn { min-height: 3rem; padding: .5rem 1rem; }
+.word-tip { margin-top: .4rem !important; color: var(--birch); font-size: .85rem; line-height: 1.35; }
+
+/* Voice settings */
+.voice-settings {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--night-lift);
+}
+h2 {
+  margin: 0 0 .5rem;
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+.hint { margin: .25rem 0 0; color: var(--birch); font-size: .95rem; }
+.voice-settings .btn { width: 100%; margin-top: 1.25rem; }

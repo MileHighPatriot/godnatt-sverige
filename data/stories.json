@@ -1,0 +1,742 @@
+{
+  "version": 1,
+  "stories": [
+    {
+      "id": "history-birka-voyage",
+      "drawer": "history",
+      "title": "The Slow Way to Birka",
+      "stampEmoji": "⛵",
+      "stampLabel": "Vikings",
+      "roles": {
+        "kid1": "the skipper",
+        "kid2": "the trader",
+        "kid3": "the lookout"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} pushed the [båt] off the shingle while the lake was still the colour of iron. It was a small boat as these things went, six strides long, built the way every boat in the north was built: overlapping planks of oak riveted together, one square sail of wool, and a steering oar hung over the right-hand side.",
+        "That oar is why sailors everywhere still call the right side of a ship starboard. The old word was [styrbord], the steering side. {kid1} had the steering oar today, and with it the job of skipper, because the family had agreed that {kid1} was the only one of the three who could be trusted not to race other boats.",
+        "The cargo sat in the middle under a greased hide: forty bars of iron from the family's furnace, a bundle of squirrel and marten furs, and a cheese that {kid3} had been told four times not to eat. They were bound for Birka, the trading town on its island in Lake Mälaren, a full day's sail to the east. This was about eleven hundred years ago.",
+        "Nobody on board wore a helmet with horns. Nobody ever had. A helmet was an expensive iron cap that most farmers could not afford, and horns on top of one would have been an excellent way to get tangled in the rigging. {kid2} wore a wool hat. {kid3} wore the hide off the cargo whenever it rained.",
+        "By midday the wind dropped, and then the fog came down, quietly, the way fog does. First the far shore went. Then the near one. Then the front of the boat started to look uncertain.",
+        "{kid3}, lying flat in the bow as lookout, reported that there was nothing to report. {kid2} suggested, helpfully, that they were probably fine. Then everyone looked at {kid1}.",
+        "This was the part of being skipper that nobody mentioned beforehand. They could keep the sail up and trust their luck among the rocks, which was fast. Or they could sit and wait for the fog to lift, which might take an hour or might take until tomorrow, and miss the market. {kid1} thought about the iron, which would take the boat to the bottom like a dropped anvil, and chose a third way.",
+        "“Sail down. Oars out. We keep the shore on the steering side, close enough to hear the waves on it, and we go slowly.”",
+        "So they crept. {kid2} rowed. {kid3} lowered a stone on a knotted line over the bow and called out the depth: three knots, three knots, two knots, and then “one knot and I can see a very large rock,” at which point {kid1} leaned hard on the oar and the very large rock slid past, close enough to touch. {kid3} touched it, to be thorough.",
+        "It took most of the afternoon. But when the fog finally thinned, there it was: a low green island, a hill with a fort on top, smoke from a hundred hearths, and a harbour so full of masts that it looked like a forest that had decided to go to sea.",
+        "Birka smelled of tar, fish and woodsmoke, and it was loud in at least five languages. There were traders selling glass cups, and a bead-maker melting coloured glass over a tiny fire while {kid3} watched with an open mouth. Goods came here from farther away than seemed possible: silk from beyond Constantinople, and silver coins stamped with curling Arabic letters, minted in cities none of them would ever see.",
+        "Coins were not counted in Birka. They were weighed. {kid2}, who had the best head for numbers, took charge of the trading and watched like a hawk as the iron merchant unfolded a small bronze scale and set lead weights in one pan. Silver went in the other: coins, rings, and pieces chopped off arm-bands. When the pans balanced, {kid2} asked very politely to see it done again with the pans swapped round. The merchant sighed, in the manner of a man who has been caught, and added another piece.",
+        "They slept that night under the upturned sail on the beach, among other crews, with a pouch of silver, a sack of salt, and a string of blue glass beads that {kid3} insisted had been necessary. Somewhere down the shore a man was telling a long story about a [vän], a friend of his, who had sailed all the way down the great rivers of the east and come home richer and no wiser.",
+        "{kid1} lay awake a little longer than the others, listening to the water tap against the hull and going over the fog one more time. Sail down, oars out, go slowly. It had not been the bold choice. It had been the right one. The iron was sold, and everyone was here.",
+        "Tomorrow they would have the wind behind them all the way home. Tonight the [båt] was pulled up safe, the fire was burning low, and the lake had gone as quiet as a held breath."
+      ],
+      "words": [
+        {
+          "sv": "båt",
+          "en": "boat",
+          "sayIt": "boht"
+        },
+        {
+          "sv": "styrbord",
+          "en": "starboard, the steering side",
+          "sayIt": "STEER-boord"
+        },
+        {
+          "sv": "vän",
+          "en": "friend",
+          "sayIt": "ven"
+        }
+      ]
+    },
+    {
+      "id": "history-vasa",
+      "drawer": "history",
+      "title": "The Ship at the Bottom of the Harbour",
+      "stampEmoji": "⚓",
+      "stampLabel": "Vasa",
+      "roles": {
+        "kid1": "the navigator",
+        "kid2": "the line-hauler",
+        "kid3": "the mud inspector"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} had been dropping a lump of metal into Stockholm harbour all summer, and so far the harbour had given back a bicycle wheel, a kettle and a great deal of mud.",
+        "The year was 1956. The small motorboat belonged to a quiet, stubborn man named Anders Franzén, who was certain that somewhere under this grey water lay a whole warship, and who had needed three extra pairs of hands. {kid1} had the old charts and the job of deciding where to try next. {kid2} worked the line. {kid3} inspected whatever came up, and had become, by August, an expert in mud.",
+        "The [skepp] they were looking for was called Vasa. In 1628 the [kung], Gustav II Adolf, had wanted the grandest ship in the Baltic, and he had wanted it quickly. He got sixty-four bronze cannons on two gun decks, masts as tall as church towers, and hundreds of carved lions, warriors and mermaids painted in colours you could see from across the water.",
+        "What he did not get was a ship that stayed upright. Vasa was too tall and too narrow, with too little weight in the bottom. Before she sailed, the navy tested her by having thirty men run back and forth across the deck together. After three runs she was rolling so badly that the admiral stopped the test. Then, with the king away at war and sending impatient letters, everybody agreed to say nothing and hope for the best.",
+        "“That's not a plan,” said {kid2}, the first time Franzén told them this.",
+        "“No,” said Franzén. “It wasn't.”",
+        "On the tenth of August 1628, with half of Stockholm watching from the shore, Vasa set sail. She fired a salute. She travelled about thirteen hundred metres, which is less than a mile. Then a gust of wind leaned her over, water poured in through the open gunports, and the grandest ship in the Baltic sank in front of everyone, flags still flying. Most of the people on board were pulled out by the small boats that rushed to help. Not all of them were, and the city was quiet about it for a long time afterwards. There was an inquiry, which found that nobody in particular was to blame. Inquiries have been finding that ever since.",
+        "After three hundred years nobody could say exactly where she lay. Franzén had spent his evenings in the archives, reading old letters, and his weekends out here, dragging the bottom. His sampler was a heavy steel tube with a sharp hollow tip. Wherever it landed, it punched out a little plug of whatever was down there.",
+        "By four o'clock on this particular afternoon it was raining sideways. {kid2} had hauled the line up forty times and had opinions about it. {kid3} had named the last nine plugs of mud, mostly after teachers. Franzén looked at {kid1}. “Your chart,” he said. “Do we go in, or do we try one more?”",
+        "{kid1} looked at the chart for a long moment. One old drawing showed a strange hump on the harbour floor near the island of Beckholmen. Everybody said it was rubble, dumped there when the dry dock was blasted out of the rock. It probably was. But rubble did not explain why the hump was so long and so narrow, and that had been bothering {kid1} for a week.",
+        "“One more,” said {kid1}. “There. On the hump. If it's rock, we go home, and I'll carry the sampler.”",
+        "{kid2} let the line run. It stopped at thirty-two metres with a thump that did not feel like mud. Hauling it back took both of them. {kid3} leaned over the side, ready with a name, and then for once had nothing to say.",
+        "Stuck in the tip of the sampler was a plug of wood. It was black, and as hard as iron. It was [ek], oak, and oak only turns black like that after centuries under water.",
+        "Nobody cheered. Franzén turned the little plug over and over in his fingers, and his hands were not quite steady. Then {kid3} asked whether this meant they could stop collecting mud, and everybody laughed much harder than the joke deserved.",
+        "Divers went down and found a wall of black timber with two rows of square holes in it. Gunports. It took five more years to bring her up, and in 1961 Vasa came out of the harbour almost whole. The Baltic is too fresh for the shipworm that eats wooden wrecks in saltier seas, so the cold and the mud had simply kept her.",
+        "You can stand beside her today, in her own museum in Stockholm, lions and all. Franzén was real, and so is everything here about the ship. The three helpers in his boat are the only part you will not find on the museum wall.",
+        "That evening the boat puttered home through the rain, three hundred years later than planned, with one small piece of a king's ship wrapped in a handkerchief."
+      ],
+      "words": [
+        {
+          "sv": "skepp",
+          "en": "ship",
+          "sayIt": "shep"
+        },
+        {
+          "sv": "kung",
+          "en": "king",
+          "sayIt": "koong"
+        },
+        {
+          "sv": "ek",
+          "en": "oak",
+          "sayIt": "ehk"
+        }
+      ]
+    },
+    {
+      "id": "history-vasaloppet",
+      "drawer": "history",
+      "title": "Ninety Kilometres After a King",
+      "stampEmoji": "⛷️",
+      "stampLabel": "Vasaloppet",
+      "roles": {
+        "kid1": "the lead skier",
+        "kid2": "the pack-carrier",
+        "kid3": "the tracker"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} were the three fastest skiers in Mora, which was the only reason anyone had knocked on their door before dawn in the coldest week of January, 1521.",
+        "The trouble had started at Christmas. A young nobleman named Gustav Eriksson had stood outside Mora church and asked the men of Dalarna to rise up against Kristian, the Danish king who ruled Sweden and ruled it cruelly. Gustav was twenty-four, on the run, and a good speaker. The men of Mora listened carefully, talked it over, and said no. They had heard grand speeches before.",
+        "So Gustav strapped on his [skidor] and set off west, towards the mountains and the Norwegian border, alone.",
+        "Then more news arrived, all of it bad. New taxes were coming. Kristian's soldiers were coming with them. The men of Mora talked it over again, rather faster this time, and decided that perhaps the young man had been right after all. This was awkward, because by then he had a long head start.",
+        "“Somebody will have to go and fetch him,” said the oldest man in the village, and everyone turned to look at the same three people.",
+        "The story has been told in Dalarna for five hundred years, and it usually says there were two skiers. Tonight there are three.",
+        "Skis in those days were long planks of pine or birch with the tips steamed into a curve, and you pushed yourself along with a single stout pole. {kid1} led, because {kid1} could hold a pace all day without burning anyone out. {kid2} carried the pack: bread, dried meat, and a pot of pine tar to keep the [snö] from clumping under the skis. {kid3} went in front wherever the trail split, because {kid3} could read ski tracks the way other people read faces.",
+        "“He's tired,” {kid3} announced at the first frozen marsh, crouched over two thin lines in the snow. “See how he's dragging the pole? And he stopped here to eat. Cheese.”",
+        "“You can't possibly tell it was cheese,” said {kid2}.",
+        "{kid3} held up a small piece of rind and looked very pleased about it.",
+        "They skied through forest so quiet they could hear the snow settle on the branches. They crossed lakes where the ice boomed under them like a slow drum. {kid2} went through the crust into a hidden stream, up to one knee, and said several things about noblemen that will not be repeated here.",
+        "By the time the light failed they had come more than halfway, and they found a hay barn standing alone in a clearing. And here {kid1} had to choose.",
+        "If they stopped for the night, Gustav might cross the border tomorrow and be gone for good. If they pushed on in the dark, on tired legs, somebody would catch a ski tip and break a ski, or an ankle, and then nobody would be fetching anybody. {kid2} wanted to sleep until spring. {kid3} wanted to go on immediately and was, at that moment, falling asleep standing up.",
+        "“We rest until the moon is over the trees,” said {kid1}. “No fire, or we'll never leave it. Then we go, and we go steadily. I'd rather arrive late than not at all.”",
+        "It was the right call. When the moon rose, the whole forest turned blue and silver, the tracks stood out like ink on paper, and they skied on rested legs with their shadows running beside them.",
+        "They caught him at Sälen, just short of the mountains. He was sitting on a woodpile outside a farmhouse, retying a binding, and he reached for his pole when he saw three figures come out of the trees.",
+        "“Mora has changed its mind,” said {kid1}, when there was breath enough to say it. “We would like you to come back. They'll follow you now.”",
+        "Gustav Eriksson looked at them for a while. Then he looked at the mountains, and then back the way they had come. “You skied all that way,” he said, “to tell me I was right?”",
+        "“We didn't enjoy it,” said {kid2}.",
+        "He went back with them. The men of Dalarna did follow him, and so, in time, did the rest of the country. Two and a half years later, on the sixth of June 1523, he was chosen king. Sweden still celebrates its national day on that date, and history remembers him as Gustav Vasa.",
+        "As for the ski trip, people decided it was worth repeating. Every year, on the first Sunday in March, about fifteen thousand skiers race the ninety kilometres from Sälen to Mora. It is called Vasaloppet, the Vasa race, and it is the oldest and biggest ski race of its kind in the world. Along the way the skiers are handed cups of warm [blåbär] soup, made from blueberries, which {kid2} would have very much appreciated.",
+        "That night in Sälen, though, there was only a floor by a stranger's fire, three pairs of skis steaming against the wall, and the deepest sleep any of them had ever had."
+      ],
+      "words": [
+        {
+          "sv": "snö",
+          "en": "snow",
+          "sayIt": "snuh"
+        },
+        {
+          "sv": "skidor",
+          "en": "skis",
+          "sayIt": "SHEE-door"
+        },
+        {
+          "sv": "blåbär",
+          "en": "blueberry",
+          "sayIt": "BLOH-bair"
+        }
+      ]
+    },
+    {
+      "id": "history-runestone",
+      "drawer": "history",
+      "title": "A Mistake Cut in Stone",
+      "stampEmoji": "🪨",
+      "stampLabel": "Runestone",
+      "roles": {
+        "kid1": "the carver",
+        "kid2": "the painter",
+        "kid3": "the chalk-marker"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} were apprentices to the best rune carver in Uppland, and on the morning this story begins, the best rune carver in Uppland had just dropped a mallet on his own hand.",
+        "It was about a thousand years ago. In those days, if you wanted someone to be remembered, you paid a carver to cut their name into a great slab of granite and set it up beside a road, where every traveller would pass it. People in this one corner of Sweden raised more of these stones than anyone else on earth. More than a thousand of them are still standing.",
+        "The customer was a farmer named Holmfast. He had built a [bro], a small bridge of logs and stones across the boggy place where the road kept sinking, and he wanted a stone beside it in memory of his mother, Gyrid. Building a bridge in somebody's name was thought to be about the kindest thing you could do for them. It was also the only reason anyone could get a cart to market in April.",
+        "“It has to be finished by the spring meeting,” said the master, holding his swollen hand in a bucket of cold water. He looked at {kid1} for a long, unhappy moment. “You have cut practice stones for three winters. You'll cut this one. Slowly.”",
+        "Each of them had a job. {kid3} drew the design on the rock in chalk: a long [orm], a serpent, looping around the edge of the stone and biting its own tail. The words would run along inside its body. {kid1} would cut them, with an iron chisel and a wooden mallet, one careful tap at a time. And when the cutting was done, {kid2} would paint it, because rune stones were not grey when they were new. They were bright: red runes, black outlines, sometimes white as well.",
+        "The runes themselves were a short alphabet of sixteen letters, made almost entirely of straight strokes, because a straight stroke is easy to cut and a curve is asking for trouble. Sixteen letters were not really enough for all the sounds in the language. One rune had to do for both K and G, another for both T and D, and nobody minded very much.",
+        "{kid3} chalked the words along the serpent, counting in a whisper. Holmfast had this stone raised in memory of Gyrid, his mother, and built this bridge. Forty-nine runes, with dots between the words.",
+        "On the fourth day of cutting, {kid1}'s chisel slipped.",
+        "It was one stroke, slanting the wrong way, in the middle of the most important word on the stone. It turned an R into a U. Where it should have said mother, the stone now said something that was not a word at all.",
+        "Nobody had seen it happen. The master was indoors, asleep. {kid2} was the first to notice, looked closely, and went rather pale.",
+        "“I can fix that,” {kid2} said at last, and it was nearly true. “I fill the wrong stroke with grey and paint the right one in red. Nobody will know.”",
+        "{kid1} thought about it. It was a real offer, and a kind one. Then {kid1} thought about rain, and frost, and summers. Paint would last twenty years if they were lucky. The [sten] would last a thousand. One day the red would wash away and every traveller on this road would read the mistake, with Gyrid's name beside it, for the rest of time.",
+        "“No,” said {kid1}. “I'm going to wake him up.”",
+        "The master came out and looked at the stone for a long while without saying anything, which was worse than shouting. Then he took the chalk from {kid3} in his good hand.",
+        "“You cannot take a stroke out of granite,” he said. “You can only add. So we add.” He drew a second stroke across the wrong one, and then a third, until the slip had disappeared into a small neat cross between two words, exactly where a dot should have been. “There. Now it looks as though we meant it. Cut that, and cut the R beside it, properly, and next time brace your wrist.”",
+        "That part is true to life, by the way. Real rune stones are full of slips: letters left out, letters backwards, words squeezed in sideways where the carver ran out of serpent. They are still there, a thousand years later, and they are some of the best things about them.",
+        "The stone went up beside the bridge at the spring meeting, shining red and black. Holmfast walked around it twice and said his mother would have complained about the cost and then told everyone in the district.",
+        "That night {kid2} was still scrubbing red paint from under ten fingernails, and {kid3} was asleep with chalk on one ear. {kid1} sat a little longer by the fire, wrist aching, perfectly content. Out by the road, the serpent held its tail in the dark and kept its words."
+      ],
+      "words": [
+        {
+          "sv": "sten",
+          "en": "stone",
+          "sayIt": "stehn"
+        },
+        {
+          "sv": "bro",
+          "en": "bridge",
+          "sayIt": "broo"
+        },
+        {
+          "sv": "orm",
+          "en": "snake or serpent",
+          "sayIt": "oorm"
+        }
+      ]
+    },
+    {
+      "id": "traditions-lucia",
+      "drawer": "traditions",
+      "title": "Lucia in the Dark",
+      "stampEmoji": "🕯️",
+      "stampLabel": "Lucia",
+      "roles": {
+        "kid1": "the leader",
+        "kid2": "the baker",
+        "kid3": "the star-carrier"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} had set three alarm clocks for half past five on the morning of the thirteenth of December, and all three alarm clocks were now flashing 00:00, because sometime in the night the power had gone out.",
+        "It was {kid1} who woke anyway, out of pure worry, and lay for a moment listening to the storm rattle the windows of Mormor and Morfar's house. Mormor means mother's mother, and Morfar means mother's father. Swedish is practical about grandparents.",
+        "The thirteenth of December is Lucia. On the old calendar it was said to be the longest night of the whole year, the night when the dark was at its strongest, and so Sweden answers it with candles. Before dawn, all over the country, a procession comes walking slowly out of the darkness, singing. At the front is Lucia, in a white gown with a red sash and a crown of lights. Behind come the attendants in white, each carrying a candle, and the star-carriers in tall pointed hats covered in gold stars. They bring coffee and saffron buns.",
+        "The plan was {kid1}'s: a surprise Lucia for Mormor and Morfar, with white gowns from the attic, a tray of buns, and electric candles, because Mormor had views about open flames and children's hair.",
+        "{kid2} had done the baking the evening before. The buns are called lussekatter, which means Lucia cats, and a proper [lussekatt] is a golden S-shape with a raisin in each curl. They are yellow with saffron, the most expensive spice in the kitchen, and {kid2} had made fourteen. Nine of them were S-shaped. The other five were described by {kid2} as “experimental” and by {kid3} as “a snail, a pretzel, and three accidents.”",
+        "{kid3} was the star-carrier, with a white gown that dragged on the floor, a pointed hat, and a gold [stjärna], a star, on the end of a stick. The hat was too big, and came down over {kid3}'s eyes on roughly every fourth step.",
+        "Now the three of them stood in the pitch-black kitchen in their gowns, and the plan was coming apart.",
+        "No power meant no electric candles, since {kid3} had borrowed the batteries on Tuesday for a torch and then forgotten to mention it.",
+        "“We could wait until it's light,” {kid2} whispered. “Do it at breakfast.”",
+        "“It isn't Lucia if it's light,” said {kid3}, from somewhere under the hat. “That's the whole point of her.”",
+        "There was a box of real candles in the pantry, and a box of matches beside it. Three real candles in three pairs of hands, on a dark staircase, with one of those pairs of hands belonging to somebody who could not reliably see, was exactly what Mormor had views about, and Mormor was right. But waiting for daylight meant there would be no Lucia at all this year. And there was an old iron lantern on the hall shelf, the kind with a glass door that latched.",
+        "“One candle,” said {kid1}. “One [ljus], in the lantern, with the door shut, and I carry it. Nobody else touches a flame. I go first and you two follow the light. Hat off on the stairs, back on at the top. And we boil the coffee water on the wood stove, so somebody find me a pan.”",
+        "Then they went up the stairs in the dark, very slowly, with a tray, a star, and one small flame behind glass.",
+        "Here is something that people who have only seen Lucia under bright lights do not know. One candle, in a completely dark house, is enormous. It lit the whole stairwell gold. It lit their white gowns, the star, and the steam rising from the coffee pot, and it threw their shadows up the wall three times their size.",
+        "Outside the bedroom door, {kid1} nodded, and they began to sing. The tune is Italian, as it happens, an old song from Naples that Sweden borrowed more than a hundred years ago and never gave back.",
+        "The door opened. Morfar stood there in his pyjamas with his hair standing straight up, and behind him Mormor was sitting up in bed with both hands pressed over her mouth.",
+        "Nobody said a word until the song was finished. Then Mormor wiped her eyes, looked at the lantern, looked at {kid1}, and said, “Glass door. Good.” From Mormor, that was a medal.",
+        "They ate the buns sitting on the big bed, all five of them, by the light of the one candle. Morfar ate the snail and declared it the best thing he had ever tasted. {kid3} fell asleep halfway through a bun, with the hat on, and the star still held upright in one hand.",
+        "The storm blew itself out towards morning. The power came back with a click and a hum, and every lamp in the house came on at once. {kid1} got up quietly and turned them all off again, and they stayed where they were a little longer, in the gold light, waiting for the sun."
+      ],
+      "words": [
+        {
+          "sv": "ljus",
+          "en": "light, or a candle",
+          "sayIt": "yoos"
+        },
+        {
+          "sv": "lussekatt",
+          "en": "a saffron bun, literally a Lucia cat",
+          "sayIt": "LOOS-eh-kat"
+        },
+        {
+          "sv": "stjärna",
+          "en": "star",
+          "sayIt": "SHAIR-na"
+        }
+      ]
+    },
+    {
+      "id": "traditions-midsommar",
+      "drawer": "traditions",
+      "title": "The Pole That Went Up Twice",
+      "stampEmoji": "🌼",
+      "stampLabel": "Midsommar",
+      "roles": {
+        "kid1": "the caller",
+        "kid2": "the flower-binder",
+        "kid3": "the frog"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} had been awake since six, which on Midsummer Eve in Sweden means the sun had already been up for hours and was not planning to leave.",
+        "Midsommar falls on a Friday in late June, close to the longest day of the year. The sky never really gets dark, and in the far north the sun does not set at all. After a winter of afternoons that end at three o'clock, Swedes take this seriously. The whole country stops, goes to the countryside, and spends the day outdoors, whatever the weather. The weather is frequently rain.",
+        "The midsommarstång is a tall wooden pole with a crossbar near the top and a big ring hanging from each end of the crossbar. On the morning of Midsummer Eve, the whole village covers every bit of it in birch leaves and wild flowers. Then everybody raises it together and dances around it.",
+        "{kid2} was in charge of flowers, which meant binding long ropes of them to wind around the pole. Every [blomma] had to be picked that morning from the meadows and the roadside, along with armfuls of birch twigs. By ten o'clock {kid2} had bound eleven metres of garland and gone slightly cross-eyed.",
+        "{kid3} was supposed to be fetching flowers for {kid2}. Instead {kid3} had spent the morning practising for the dancing, and one dance in particular. It is called Små grodorna, the little frogs. The song points out that frogs have no ears and no tails, and the dance involves squatting down and hopping around the pole while making frog noises. A [groda] is a frog. Grown adults do this in public once a year, without embarrassment. {kid3} intended to be the best frog the village had ever seen.",
+        "And {kid1} had been given the job that usually went to someone's uncle. {kid1} was the caller.",
+        "Raising the pole takes about twenty people. Some people lift from the top end, and others push it higher with long pairs of poles tied together like scissors, walking them forward a step at a time. One person stands back where the whole pole is in view and calls the lift, because the people underneath cannot see what the top is doing. If the caller gets it wrong, twelve metres of timber come down sideways into the herring.",
+        "“Everyone ready?” called {kid1}, in a voice that came out steadier than expected. “On three. Ett, två, tre, lift!”",
+        "The pole came up off the grass. Step by step the scissor-poles walked forward, and the two great flower rings swung out and began to rise.",
+        "It was halfway up, at the worst possible angle, when {kid1} saw it. The left-hand ring was hanging wrong. One of its two ropes had slipped off the end of the crossbar, and the ring dangled by the other, turning slowly. With every shove from below, that last rope crept a little nearer the end.",
+        "Nobody else could see. In ten seconds the pole would be upright and everyone would be clapping. Then the ring would either hold all day or drop from the height of a house onto the dancing.",
+        "Stopping now meant lowering the whole thing back down, in front of the entire village, on the caller's very first lift. {kid1} took one breath.",
+        "“Stop! Hold it there. Now down. Slowly, all the way down. The left ring is coming off.”",
+        "There was a groan from twenty throats. Somebody's uncle said that it would probably have been fine. The pole came down, a step at a time, and lay in the grass looking foolish.",
+        "Then {kid2} went along it to the crossbar and picked up the loose rope, which had worn half through against the wood. {kid2} held it up without a word. The groaning stopped. Somebody's uncle became very interested in his shoes.",
+        "It took {kid2} four minutes and a lot of string to bind the ring back on. “Ett, två, tre,” called {kid1}, and this time the pole went up, and up, and dropped into its hole with a thump you could feel through your feet.",
+        "After that it was simply Midsummer. They ate at long tables in the grass: pickled [sill], which is herring, with new potatoes boiled with dill, and then strawberries and cream. {kid3} led the frog dance four times running and had to be carried off the field, still hopping.",
+        "Late in the evening, when it should have been dark and was not, {kid2} went out alone and picked seven different kinds of flowers. The old custom says that if you pick them in silence and sleep with them under your pillow on Midsummer night, you will dream of the person you are going to marry. {kid1} was asked about this and declined to comment.",
+        "At eleven the sky was still pale gold at the edges. The pole stood over the empty dance floor, and three people were falling asleep with the curtains wide open, because there was no point in closing them."
+      ],
+      "words": [
+        {
+          "sv": "blomma",
+          "en": "flower",
+          "sayIt": "BLOOM-ah"
+        },
+        {
+          "sv": "groda",
+          "en": "frog",
+          "sayIt": "GROO-dah"
+        },
+        {
+          "sv": "sill",
+          "en": "herring",
+          "sayIt": "sil"
+        }
+      ]
+    },
+    {
+      "id": "traditions-valborg",
+      "drawer": "traditions",
+      "title": "The Bonfire and the Hedgehog",
+      "stampEmoji": "🔥",
+      "stampLabel": "Valborg",
+      "roles": {
+        "kid1": "the fire-keeper",
+        "kid2": "the stacker",
+        "kid3": "the inspector"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} had been building the bonfire for two weeks, and by the last day of April it was taller than the bus shelter.",
+        "The thirtieth of April is Valborg. It is the night when Sweden officially declares that winter is over, whether winter agrees or not. In every town and village people gather at dusk around a huge bonfire. A choir stands beside it and sings the old songs that welcome the [vår], the spring, and somebody gives a speech, and everybody stands with a cold back and a warm front and watches the sparks go up.",
+        "One explanation for the fires is that farmers lit them to frighten wolves and foxes away before the animals were let out to graze. The other is that every garden needs clearing in April and the branches have to go somewhere. Both are probably true.",
+        "The village fire was built on the gravel by the lake, and this year the fire brigade, which was a man named Göran with a van, had picked his helpers. {kid2} was the stacker. {kid2} allowed nothing on the pile that was not plain wood, and had turned away Mr Lindqvist's broken garden chair three separate times.",
+        "{kid3} was the inspector. Nobody had asked for an inspector. The inspector walked around the pile every afternoon with a notebook and reported on beetles.",
+        "And {kid1} was the fire-keeper. Göran had handed over the long torch and said that the fire would be lit at eight o'clock sharp, when the choir finished its second song, and that {kid1} would be the one to light it. It was an honour that had never before gone to anyone under forty.",
+        "At a quarter to eight, with most of the village gathered and the choir lined up in its scarves, {kid3} appeared at {kid1}'s elbow and pulled on a sleeve.",
+        "“There's something in the fire.”",
+        "“There's wood in the fire,” said {kid2}.",
+        "“There's something living in the fire. On the lake side, at the bottom. I heard it. It huffed at me.”",
+        "{kid1} gave the torch to {kid2}, knelt on the gravel on the lake side, and shone a phone light in among the branches. For a moment there was nothing. Then, deep in the middle, in a nest of last year's leaves, something round and brown moved and huffed, exactly as described.",
+        "It was an [igelkott], a hedgehog. In fact it was a hedgehog who had just woken from five months of sleep, found a huge heap of branches and dry leaves, and concluded that somebody had built it a house.",
+        "This happens all over Sweden, every single year. It is the reason the animal welfare people say the same thing each April: do not light the pile where it stands.",
+        "{kid1} stood up. The choir had started its first song. Two hundred people were waiting, and Göran was looking at his watch.",
+        "There were two quick ways out. One was to poke the hedgehog with a stick until it ran, which would probably send it deeper into the pile. The other was to light the far side and trust it to leave by itself, and {kid1} could not think about that one for long. There was only one slow way. You take the bonfire apart and build it again somewhere else.",
+        "{kid1} walked over to Göran and said so.",
+        "“All of it?” said Göran.",
+        "“All of it. Three metres to the left. You can't just lift a hedgehog out, they go further in. If everyone carries one armful, it's ten minutes.”",
+        "And then {kid1} did the hard part, which was to turn round and tell two hundred people. It was not a good speech. It was mostly the word hedgehog. But it turned out that two hundred Swedes who have stood through one winter too many are perfectly willing to carry branches for a hedgehog, and within a minute there was a line of them, passing wood from hand to hand, with the choir still singing in the background. {kid2} directed the new stack, loudly, and it went up straighter than the first one had.",
+        "When the old pile was down to its last layer, the hedgehog sat blinking in a ring of phone lights, deeply offended. {kid3} carried it to the hedge in a hat, at arm's length, whispering apologies, and it stamped off into the dark without a backward look.",
+        "At twelve minutes past eight, {kid1} touched the torch to the windward side, low down, and stepped back.",
+        "The [eld] caught with a roar. It climbed until the sparks went higher than the birches and the whole shore turned orange, and the choir, which had now had time to practise twice, sang the winter out. Göran said twelve minutes late was the best Valborg fire he had ever seen. He also said {kid1} could light it again next year.",
+        "Much later the fire had burned down to a red heap, and three tired people walked home smelling of smoke. Somewhere in the hedge a hedgehog was going back to sleep. Winter was over."
+      ],
+      "words": [
+        {
+          "sv": "vår",
+          "en": "spring",
+          "sayIt": "vohr"
+        },
+        {
+          "sv": "igelkott",
+          "en": "hedgehog",
+          "sayIt": "EE-gel-kot"
+        },
+        {
+          "sv": "eld",
+          "en": "fire",
+          "sayIt": "eld"
+        }
+      ]
+    },
+    {
+      "id": "traditions-kraftskiva",
+      "drawer": "traditions",
+      "title": "The Night of the Crayfish",
+      "stampEmoji": "🦞",
+      "stampLabel": "Kräftskiva",
+      "roles": {
+        "kid1": "the rower",
+        "kid2": "the trap-hauler",
+        "kid3": "the measurer"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} rowed out onto the lake at ten o'clock on an August night, with six wire traps, a bucket of bait, and strict instructions to come back with at least sixty crayfish.",
+        "The party was tomorrow. In Sweden, August means the kräftskiva, the crayfish party, and it has rules. You eat outdoors if the weather allows, at a long table. You hang up round paper lanterns printed with the face of a smiling [måne], the man in the moon. Everybody wears a small pointed paper hat and a paper bib. And in the middle of the table sits a mountain of bright red crayfish, boiled in salty water with great bunches of flowering dill and served cold.",
+        "A [kräfta] looks like a lobster that stopped growing at the length of your hand. Eating one is slow, messy work for a very small amount of food, and that is half the fun. You are allowed to slurp the juice out of the shell, loudly.",
+        "For most of the last century it was against the law to catch crayfish in Sweden before early August. The law is gone now, but the whole country still waits.",
+        "Tonight {kid1} had the oars. Morfar had rowed for the catch every year for fifty years, and this year he had put the oars into {kid1}'s hands on the jetty and said, “Your boat. Your decisions. I'm going to bed.”",
+        "Crayfish come out at night to feed along the stony shallows, so that is where you set the traps. {kid2} baited each one with a piece of fish and lowered it on a line with a cork float. {kid3} held the [lykta], the lantern, over the side and kept up a steady report. “Stone. Stone. Stone. Stone with legs! No. Stone.”",
+        "They set all six along their own shore, from the jetty to the big rock that marked the end of the family's water. Then they sat in the dark and waited.",
+        "After an hour, they hauled.",
+        "The first trap held four crayfish. The second held three. {kid3} was the measurer, with a notched stick, because the family rule was older than Morfar: anything shorter than the notch goes back to grow.",
+        "“Too small. Too small. This one's all right. Too small. This one tried to pinch me, so it's going back on principle.”",
+        "By the sixth trap they had counted, sorted and counted again. Thirty-one crayfish were crawling over each other in the bucket. The same number again had gone back over the side. It was nearly midnight.",
+        "“Thirty-one,” said {kid2}. “For twenty people. That's one and a half each. That isn't a crayfish party, that's a tasting.”",
+        "Then {kid3} lifted the lantern and pointed it past the big rock.",
+        "Beyond the rock lay the neighbour's bay. It was shallow and stony, and it was perfect. Even from here, in the edge of the lantern light, they could see the bottom moving. There were crayfish on every stone. Old Mrs Ekström hardly fished there any more. Her house was dark. It would take twenty minutes.",
+        "{kid2} looked at {kid1}. So did {kid3}. Nobody suggested it out loud, which was how {kid1} knew that everybody was thinking it.",
+        "Here is a thing about Sweden. You may walk across almost anybody's land, and pick the berries, and swim from the rocks. But the crayfish in a lake belong to whoever owns that piece of water, and everybody knows exactly where the lines run. {kid1} had known where that rock was since before learning to swim.",
+        "It was also true that nobody would ever find out. {kid1} sat with the oars dripping and thought about that for a while, and noticed that it did not make any difference.",
+        "“No,” said {kid1}. “That's her water. We reset ours, further out, where it's deeper, and we stay as long as it takes. And if we come home with thirty-one, I'll tell Morfar why.”",
+        "It took until two in the morning. The deeper water was slower, but the crayfish in it were bigger. When they finally bumped against the jetty, with {kid3} asleep in the bow on a pile of life jackets, there were fifty-four in the bucket. It was not sixty. {kid1} wrote the number on a piece of paper and left it on the kitchen table, with one more line underneath it: stayed on our side of the rock.",
+        "At four that afternoon, while {kid2} was hanging moon lanterns in the apple tree, old Mrs Ekström came down the path with a bucket of her own. “I heard you were short,” she said. “I can't eat all mine. Somebody was out very late on your side last night. I noticed they stopped at the rock.”",
+        "So there were eighty-odd crayfish in the end, and paper hats for everyone. {kid3} slurped louder than anybody at the table. The lanterns glowed in the apple tree long after dark, a whole row of little moons, with the real one coming up over the lake behind them."
+      ],
+      "words": [
+        {
+          "sv": "måne",
+          "en": "moon",
+          "sayIt": "MOH-neh"
+        },
+        {
+          "sv": "kräfta",
+          "en": "crayfish",
+          "sayIt": "KREF-tah"
+        },
+        {
+          "sv": "lykta",
+          "en": "lantern",
+          "sayIt": "LIK-tah"
+        }
+      ]
+    },
+    {
+      "id": "folklore-farm-tomte",
+      "drawer": "folklore",
+      "title": "The Tomte's Complaint",
+      "stampEmoji": "🥣",
+      "stampLabel": "Tomte",
+      "roles": {
+        "kid1": "the oldest",
+        "kid2": "the reader",
+        "kid3": "the cook"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} had lived on the old farm for exactly three weeks when things began to go missing.",
+        "It was small things at first. Left mittens, never right ones. The lid of the milk can. Then the cows' tails turned up neatly plaited together one morning, and {kid3}'s boots were found on the roof of the henhouse, side by side, facing east.",
+        "{kid2} was the one who worked it out, from a book of old stories belonging to the family who had farmed here before. Every old farm in Sweden, the book explained, has a [tomte]. He is about as tall as a milk pail and very, very old. He wears grey, with a red cap, and has a beard down to his belt. He is nobody's servant. He is more like a caretaker who came with the land. He looks after the animals at night. He is proud, and tidy, and very easily offended.",
+        "“And what does he want?” asked {kid1}.",
+        "{kid2} turned the page. “Respect. No swearing in the barn. No waste. And on Christmas Eve, a bowl of [gröt] left out for him. Porridge. With butter. It says here that one farmer forgot the butter, and in the morning his best cow was on the roof.”",
+        "Christmas Eve was the next day, so {kid3} made the porridge. {kid3} had never made porridge before, and the result was thick enough to stand a spoon in. For safety, {kid3} dug a hole in the middle, dropped in a lump of butter the size of a fist, and then, so that it would be a nice surprise, covered it over again with porridge.",
+        "They left the bowl on the barn step at dusk, and went in to their own Christmas.",
+        "{kid1} could not sleep that night. Some time after midnight {kid1} put on a coat and boots and went out across the yard. The barn was warm and dark, and there was a small light at the far end.",
+        "He was sitting on an upturned bucket beside the stall of the old mare, with the porridge bowl on his knees, and he was furious.",
+        "“No butter,” he said, without turning round. “Five hundred Christmases, and the new people cannot find a piece of butter. I have tied cows together for less.”",
+        "{kid1}'s heart was going very fast. {kid1} said, as politely as possible, “I think you should eat down to the middle before you decide.”",
+        "There was a long, dangerous silence. Then the spoon went in. It went in again. It hit something, and a gold puddle of melted butter welled up through the porridge like a spring.",
+        "“Hm,” he said. It was not an apology. But he shifted along the bucket by the width of one hand, which, from a tomte, is an invitation to stay.",
+        "So {kid1} sat down on the straw, and the old man began, in a low voice, to talk.",
+        "He said the last family had stopped listening to him. And he said the mare was not just fat, whatever the new farmer thought. She was carrying a foal, and it was coming tonight, early, and it was lying wrong. He could keep her calm. He could not turn a foal with hands the size of walnuts.",
+        "“She needs the animal doctor,” he said. “Before morning. I have looked after this [häst] since she could not stand, and I cannot do this one thing.” He put the spoon down. “I am telling you because you came out here. You will not say who told you.”",
+        "And there was {kid1}'s problem, sitting on a bucket. It meant waking a father at one in the morning on Christmas night, in a house where nobody believed in anything smaller than a tractor, with no reason that could be said out loud. It would be easy to wait until daylight and let him find out for himself. It would also be too late.",
+        "{kid1} stood up. “I won't say. But I'm going to get him now.”",
+        "It was not an easy conversation. But {kid1} did not budge, and did not explain, and stood in the bedroom doorway until their father sighed and came out with a torch to prove there was nothing wrong.",
+        "He took one look at the mare and ran for the telephone.",
+        "The vet came through the snow at two. {kid2} held the lamp. {kid3} boiled water, which nobody had asked for. And just before four on Christmas morning, a wet, wobbly, long-legged foal slid out into the straw, sneezed, and tried to stand up.",
+        "“How on earth did you know?” their father asked afterwards, wiping his hands.",
+        "“I just went out to look,” said {kid1}, and that was true.",
+        "The empty porridge bowl was back on the barn step at breakfast, scraped clean. Beside it lay eleven left mittens and the lid of the milk can.",
+        "Nothing went missing on the farm after that. And every Christmas Eve the butter went in the middle, where a person has to trust that it is there."
+      ],
+      "words": [
+        {
+          "sv": "gröt",
+          "en": "porridge",
+          "sayIt": "gruht"
+        },
+        {
+          "sv": "tomte",
+          "en": "a small old farm guardian",
+          "sayIt": "TOM-teh"
+        },
+        {
+          "sv": "häst",
+          "en": "horse",
+          "sayIt": "hest"
+        }
+      ]
+    },
+    {
+      "id": "folklore-dala-horse",
+      "drawer": "folklore",
+      "title": "The Best Horse in the Sack",
+      "stampEmoji": "🐴",
+      "stampLabel": "Dala Horse",
+      "roles": {
+        "kid1": "the carver",
+        "kid2": "the painter",
+        "kid3": "the namer"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} came down out of the forests of Dalarna in the hungry end of winter, pulling a sledge loaded with baskets, and carrying a sack of small wooden horses.",
+        "It was about two hundred years ago. In the villages around Mora the farms were small, the soil was thin and the winters were long, so the people there had become very good at making things to sell. And through the dark months, in the forest cabins where the woodcutters lived, somebody was always sitting by the fire whittling a horse out of a scrap of pine.",
+        "The horses were made for children, at first. A real horse was the most valuable thing a farm could own, and a child who could not have one could at least have a small one. Later the painters painted them red, with the red that came from the great copper mine at Falun, and gave them a harness and saddle of curling flowers in white, green, yellow and blue.",
+        "In this family, {kid1} did the carving. A carving [kniv] is short and extremely sharp, and in Swedish you pronounce the K. {kid1} had been trusted with one for two winters now and could turn a block of [trä], of wood, into a horse in the time it took a pot to boil.",
+        "{kid2} painted. {kid2} had a steady hand, three brushes made from squirrel tail, and strict standards.",
+        "{kid3} sanded them smooth, and had also taken on the job of naming them. Every horse had a name. There was Thunder, and Thunder the Second, and Porridge, and a slightly lopsided one called The Mayor.",
+        "The horses were not only toys. On the road they were money. People from Dalarna walked half the length of Sweden every winter selling what they had made, and when they needed a bed and a bowl of soup, they paid with a horse.",
+        "By the third week they had five horses left. Four were ordinary. The fifth was different.",
+        "It was the best thing {kid1} had ever carved. The horse had come out with its neck arched and its ears pricked as if it had just heard something. {kid2} had spent three evenings on the paint. It was [röd], a deep glowing red. {kid3} had named it King Gustav, and it travelled at the top of the sack wrapped in a wool sock.",
+        "King Gustav was for the spring market in the big town, where a merchant might pay real silver for a horse like that. It would be enough silver, {kid1} had worked out, for seed barley and a new axe head.",
+        "The storm caught them a day short of the town. They found the farm by walking into its fence.",
+        "The farmer's wife took one look at them and opened the door wide. In the corner of the kitchen there was a bed, and in it a small girl with a cough that shook her whole body. She had been ill since Christmas, her mother said quietly. She was getting better. But she had not been out of that bed in two months, and she had stopped asking to.",
+        "In the morning {kid1} opened the sack to pay for the night, as was right.",
+        "The four ordinary horses stood in a row on the kitchen table. Any one of them was a fair price for soup and a bed.",
+        "The girl had turned her head on the pillow to look. She did not ask for anything.",
+        "{kid2} saw {kid1}'s hand go back into the sack, and went still. “That's the axe head,” {kid2} said, very quietly. “That's the barley.”",
+        "“I know what it is,” said {kid1}.",
+        "It was a real choice, and {kid1} did not pretend otherwise. The family at home needed that silver. Nobody here had asked for more than an ordinary horse. But {kid1} had made the thing, and knew what it was for. It had been made for a child to look at. A merchant would only look at the price.",
+        "{kid1} unrolled the wool sock and stood King Gustav on the blanket, by the girl's hand.",
+        "She did not say anything. She picked the horse up in both hands and turned it to the window, where the light went into the red like a lamp being lit, and for the first time since Christmas, her mother told them later, she sat up.",
+        "“His name is King Gustav,” said {kid3}, who could not help it. “He's not afraid of anything except soup.”",
+        "They sold the four ordinary horses at the market, for copper, and bought half as much barley as they had planned and no axe head at all. {kid2} did the sums three times on the walk home, and did not once say that it had been the wrong thing to do.",
+        "“I can carve another one,” said {kid1}, on the long road north. And that night, by the fire in a stranger's barn, with a block of pine and the short sharp knife, {kid1} began."
+      ],
+      "words": [
+        {
+          "sv": "röd",
+          "en": "red",
+          "sayIt": "ruhd"
+        },
+        {
+          "sv": "kniv",
+          "en": "knife",
+          "sayIt": "k-NEEV"
+        },
+        {
+          "sv": "trä",
+          "en": "wood",
+          "sayIt": "treh"
+        }
+      ]
+    },
+    {
+      "id": "folklore-giants-throw",
+      "drawer": "folklore",
+      "title": "The Giant Who Missed",
+      "stampEmoji": "🔔",
+      "stampLabel": "The Giant",
+      "roles": {
+        "kid1": "the head ringer",
+        "kid2": "the measurer",
+        "kid3": "the climber"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} were the bell-ringers of a small village in the forest, back when the church was so new that the roof still smelled of tar.",
+        "All over Sweden, out in the woods and the middle of fields, there are enormous boulders sitting where no boulder has any business to be. Some are as big as a cottage. For as long as people have lived here they have looked at those stones and asked the obvious question, which is: who threw that?",
+        "The old answer was that a [jätte] did, a giant. A boulder like that is still called a jättekast, a giant's throw.",
+        "The giant lived on the mountain across the valley. He was very old and very large and wanted, more than anything in the world, to be left alone. He did not eat people. He ate mostly rock, and the occasional pine tree for the fibre, and he had found the last few hundred years extremely restful.",
+        "Then the village built a church, and the church got a bell.",
+        "A church [klocka] is not a quiet thing. This one could be heard for a day's walk in every direction. It rang at dawn. It rang at dusk. It rang for weddings and funerals and whenever somebody's cow got out. Giants in the old stories cannot stand the sound of church bells. It goes through their heads like a nail.",
+        "{kid1} was the head ringer, which meant {kid1} held the rope and decided when and how long.",
+        "The boulder arrived on a Tuesday. Something the size of a hay barn came down in the rye field north of the church with a thump that knocked every hat off in the village.",
+        "{kid2} went out to measure. “Four hundred and twelve paces short,” {kid2} reported, “and well off to the left. He can hear us, but he can't see where we are. He'll get closer.”",
+        "The village held a meeting. Some wanted to take the bell down. Some wanted to ring it twice as much, to drive the giant off for good.",
+        "When they had all finished shouting, they turned to {kid1}. It was {kid1}'s rope.",
+        "{kid1} had been thinking about it up in the bell tower. The bell mattered. When somebody was lost in the forest it was the only thing that could call them back. But the giant had been there first. And nobody had asked him anything.",
+        "“I'm not taking it down,” said {kid1}, “and I'm not ringing it more. I'm going up there to talk to him. Nobody rings until I'm back.”",
+        "They went up the mountain the next morning, all three of them. {kid3}, the best climber in the village, went up the last cliff like a squirrel with a whole round [ost], a cheese, tied on like a rucksack. {kid3} believed that nobody stays angry once they have been given cheese.",
+        "The giant was sitting among the pines with his hands over his ears. He was the size of a hill. There was a small birch tree growing out of his shoulder.",
+        "“No more,” he said. “I have had four hundred years of quiet, and now there is this clanging. I cannot sleep. I have a pain behind my eyes.”",
+        "“We know,” {kid1} shouted up. “We came to say we should have asked. We can't stop ringing. People get lost without it. But we don't have to ring it the way we do.”",
+        "And then {kid1} made an offer, which had been worked out in the bell tower. The bell would ring at dawn and at dusk, twelve strokes each and no more, so that he would always know when it was coming and when it would be over. It would ring for one other thing only, which was when someone was lost. Never for cows.",
+        "The giant thought about it. That took most of the morning, because giants think at about the speed that moss grows. {kid2} used the time to measure his left foot, which was nineteen paces long. {kid3} climbed up as far as his knee, unwrapped the cheese, and held it out. It disappeared between a thumb and finger the size of tree trunks.",
+        "“Twelve strokes,” the giant said at last. “And nothing for cows.”",
+        "“The cheese was acceptable,” he added, and closed his eyes.",
+        "That was the end of the boulders. The bell rang twelve at dawn and twelve at dusk for as long as anyone could remember, and the giant slept on his mountain. In time so much moss and forest grew over him that nobody could say any longer which hill he was.",
+        "The stone in the rye field is still there. Geologists will tell you that it was carried from far in the north by the ice. The ice once lay up to three kilometres thick over Sweden, and when it melted, about ten thousand years ago, it left stones like that one behind. That explanation is true. But the village still calls the stone the giant's throw, and to this day nobody there rings a bell for a cow."
+      ],
+      "words": [
+        {
+          "sv": "jätte",
+          "en": "giant",
+          "sayIt": "YET-eh"
+        },
+        {
+          "sv": "klocka",
+          "en": "bell, or clock",
+          "sayIt": "KLOK-ah"
+        },
+        {
+          "sv": "ost",
+          "en": "cheese",
+          "sayIt": "oost"
+        }
+      ]
+    },
+    {
+      "id": "everyday-fika",
+      "drawer": "everyday",
+      "title": "No Cups to Go",
+      "stampEmoji": "☕",
+      "stampLabel": "Fika",
+      "roles": {
+        "kid1": "the manager",
+        "kid2": "the baker",
+        "kid3": "the sugar expert"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} were left in charge of Mormor's café at half past one on a Saturday, when Mormor slipped on the back step, sat down hard, and announced that her ankle was the size of a bread loaf.",
+        "It was a small café with six tables and a bell on the door. Mormor, their mother's mother, had run it for thirty-one years. From a chair in the kitchen, with her foot up on a flour sack, she now handed out jobs like a general.",
+        "{kid1} got the till, the coffee machine and the front of the shop. “You're the manager,” Mormor said. “Whatever happens out there, you decide. I can't hop.”",
+        "{kid2} got the dough, which had to become forty cinnamon buns by three o'clock. {kid3} got the pearl sugar, which was a mistake.",
+        "The reason three o'clock mattered is [fika].",
+        "Fika is a Swedish word that does not translate. It means stopping what you are doing, sitting down with somebody, and having a cup of coffee, or juice, or hot chocolate, with something sweet to eat. That sounds like a snack. It is not a snack. A snack is something you eat while doing something else. Fika is the something else. Swedes do it twice a day, in the middle of the morning and the middle of the afternoon. If you turn up at a Swedish workplace at three and find it empty, nobody has been kidnapped. They are having fika.",
+        "And the thing you eat at fika, more often than not, is a [kanelbulle]. A Swedish cinnamon bun is small and not too sweet, with cardamom in the dough, and it is twisted into a knot. On top it has pearl sugar: hard little white lumps that do not melt in the oven.",
+        "In the kitchen, {kid2} tried to tie the knots the way Mormor did. Mormor could do one in two seconds without looking. {kid2}'s first six looked like something a sailor would be ashamed of. By the twentieth they were good, and Mormor nodded from her chair.",
+        "{kid3} felt strongly that Mormor's usual amount of pearl sugar was stingy. The first tray went into the oven looking as though it had been snowed on, and the floor crunched underfoot for the rest of the day.",
+        "Out front, {kid1} had worked the till, burned one finger on the coffee machine, and served eleven customers without disaster. The three o'clock crowd filled every table.",
+        "Then the bell on the door rang, hard, and a man came in walking fast.",
+        "He was wearing a suit and holding a phone, with a second phone in the other hand.",
+        "“Coffee, large, and one of those,” he said, pointing at the buns. “To go. Quick as you can, I've got a call in four minutes.”",
+        "There were no paper cups under the counter. In thirty-one years Mormor had not sold one cup of coffee to somebody who was walking out of the door with it.",
+        "The easy thing was obvious. There was a jam jar with a lid on the shelf. {kid1} could pour the coffee into that, put the bun in a napkin, take the money and have him gone in thirty seconds. From her chair in the kitchen Mormor could see the whole thing through the hatch. She raised her eyebrows and said nothing at all.",
+        "“I'm sorry,” said {kid1}. “We don't have cups to go. But that table by the window is free, the buns came out of the oven six minutes ago, and it'll take you ten minutes. I'll bring it over.”",
+        "The man stared. “I don't have ten minutes.”",
+        "“Nobody does,” said {kid1}. “That's sort of the point.”",
+        "Then one of the phones buzzed in his hand, and he looked at it, and then he looked at the window table with the sun on it. Something in his shoulders came down about two centimetres.",
+        "“Ten minutes,” he said, and turned the phone over on its face.",
+        "{kid1} brought him a proper cup, with a saucer, and the best-looking bun on the tray. He ate it slowly, looking out of the window. After a while he took his jacket off.",
+        "He stayed for forty minutes, and he had a second bun. On his way out he stopped at the counter and said “[Tack],” which means thank you. He said it as though he meant considerably more than that.",
+        "When the last customer had gone and the sign was turned to closed, Mormor made them all sit down at the window table. There were four buns left. {kid3} got the one from the first tray, with enough sugar on it to fill a salt shaker, and was delighted.",
+        "“You lost a sale to anyone in a hurry,” Mormor said to {kid1}, stirring her coffee.",
+        "“I know.”",
+        "“Good,” said Mormor. “I've been losing that sale for thirty-one years.” And she pushed the last bun across the table.",
+        "They sat there until the light went, with the floor still crunching faintly under their feet, and nobody looked at a clock."
+      ],
+      "words": [
+        {
+          "sv": "fika",
+          "en": "a sit-down coffee break with something sweet",
+          "sayIt": "FEE-ka"
+        },
+        {
+          "sv": "kanelbulle",
+          "en": "cinnamon bun",
+          "sayIt": "ka-NEEL-bool-eh"
+        },
+        {
+          "sv": "tack",
+          "en": "thank you",
+          "sayIt": "tahk"
+        }
+      ]
+    },
+    {
+      "id": "everyday-allemansratten",
+      "drawer": "everyday",
+      "title": "The Perfect Campsite",
+      "stampEmoji": "🏕️",
+      "stampLabel": "Right to Roam",
+      "roles": {
+        "kid1": "the expedition leader",
+        "kid2": "the forager",
+        "kid3": "the tent boss"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} had been paddling since breakfast, and the only thing all three agreed on by late afternoon was that somebody else should have been steering.",
+        "The lake was long and narrow and ran through the [skog], the forest, for more kilometres than they had counted on. Their parents were following a day behind, which made this the first night the three of them had ever camped by themselves. {kid1} was expedition leader.",
+        "Sweden has a thing called allemansrätten. It means everyone's right. In most countries, land belongs to somebody, and you need permission to be on it. In Sweden you may walk, ski, ride or paddle across almost any land or water in the country, whoever owns it. You may pick wild berries, mushrooms and flowers and take them home. And you may put up a tent and sleep for a night or two nearly anywhere. Since 1994 it has been written into the Swedish constitution.",
+        "It comes with rules, and Swedish children learn them about the same time as they learn to tie their shoes. They fit into four words: inte störa, inte förstöra. Do not disturb, do not destroy. You stay well away from people's houses. You do not break branches off living trees. And when you go, nobody should be able to tell you were ever there.",
+        "By six o'clock, everybody's arms had stopped working, and {kid3} had started reading out the names of imaginary restaurants.",
+        "And then, round a bend, there it was. The perfect campsite.",
+        "It was a little point of land with a sandy beach and a patch of short green grass, as flat as a table.",
+        "“Yes,” said {kid2}.",
+        "“I'll get the tent,” said {kid3}, who was already half out of the canoe.",
+        "“Wait,” said {kid1}.",
+        "{kid1} had seen what the other two had not, because the other two were looking at the grass. Up behind the birch trees, perhaps sixty metres back, there was a corner of a red wall, and a window with a white frame. It was a summer cottage. The grass was short because somebody cut it. This was somebody's garden, and it just happened to have no fence, because nobody in Sweden fences a lake.",
+        "There was no car, no smoke, and no boat at the little jetty.",
+        "“There's nobody there,” said {kid2}, following {kid1}'s eyes. “They'd never know.”",
+        "“My arms have come off,” added {kid3}. “I just want that on the record.”",
+        "Everything {kid2} said was true. And {kid1} was every bit as tired as the other two, and wanted that flat grass very badly indeed.",
+        "But the rule did not say stay away from houses when somebody is watching. It said stay away from houses. The whole thing only worked, for everybody in the entire country, because people kept to it when nobody was looking.",
+        "“It's too close,” said {kid1}. “We'd be in their garden. We keep going until we can't see the house, and I'll paddle in front.”",
+        "The canoe groaned. Possibly it was {kid3}.",
+        "It took another forty minutes. The place they found was nothing like perfect. It was a hump of grey rock sloping into the water, with a hollow of blueberry bushes and moss behind it and pine trees all round.",
+        "{kid3} was tent boss. The [tält] went up on the moss in the hollow, after {kid3} had lost two pegs, found one, and tied one corner to a pine root. From some angles it looked like a tent.",
+        "{kid2} had gone quiet and wandered off among the trees, still a little cross. Ten minutes later there was a shout.",
+        "Under the pines, pushing up through the moss in a long crooked line, were chanterelles. They are the best wild [svamp], the best mushroom, in Sweden. They are the colour of egg yolk, with wavy edges. {kid2} filled a hat with them. Then {kid2} filled a mug with blueberries, and came back grinning and purple to the wrists.",
+        "They did not light a fire on the bare rock. Fire cracks rock, and the scar stays for good. They used the little camping stove. {kid1} fried the chanterelles in butter and they ate them straight from the pan with bread, passing one fork around. The sun went down across the lake, and the rock was still warm underneath them from the day.",
+        "“This is better than the grass,” {kid2} admitted. “Don't tell anyone I said so.”",
+        "In the morning they packed everything, and {kid1} walked the camp twice. They found the second tent peg and picked up one bread bag and a single sock. When the canoe pushed off there was nothing left on the rock except a damp patch where the stove had stood, and that dried while they watched.",
+        "Half an hour down the lake they passed a car coming along the forest road, piled with bags, heading for a red cottage with a lawn. {kid1} saw it, and did not say a word, and paddled on with a small smile."
+      ],
+      "words": [
+        {
+          "sv": "skog",
+          "en": "forest",
+          "sayIt": "skoog"
+        },
+        {
+          "sv": "tält",
+          "en": "tent",
+          "sayIt": "telt"
+        },
+        {
+          "sv": "svamp",
+          "en": "mushroom",
+          "sayIt": "svahmp"
+        }
+      ]
+    },
+    {
+      "id": "everyday-norrsken",
+      "drawer": "everyday",
+      "title": "Turning Back at the Pass",
+      "stampEmoji": "🌌",
+      "stampLabel": "Northern Lights",
+      "roles": {
+        "kid1": "the trip leader",
+        "kid2": "the wood-chopper",
+        "kid3": "the weather reporter"
+      },
+      "text": [
+        "{kid1}, {kid2} and {kid3} had skied nine kilometres uphill to reach a hut with no electricity, no running water and no telephone signal, and all three of them thought it was the best place they had ever been.",
+        "It stood by itself in a white valley in the far north of Sweden, a long way above the Arctic Circle. Up here the mountains are old and rounded, with no trees on them at all. The Swedish word for mountains like these is [fjäll].",
+        "The hut was a [stuga], a cabin, one of a chain of them a day's skiing apart along the mountain trails. They run on trust. You chop the wood you burn, and then some more for whoever comes next. You fetch your water in a bucket from a hole in the river ice. The rules are pinned up by the door.",
+        "Their aunt Karin had brought them, and on the first evening she had pushed the map across the table to {kid1}. “I'm only here to carry the chocolate,” she said. “Tomorrow you lead. You make the calls. I'll tell you if you're about to kill us. Otherwise I'm keeping my mouth shut.”",
+        "The plan for the second day was to go over the pass at the head of the valley and down to the next hut, which had a sauna. {kid3} had talked about the sauna without stopping since breakfast.",
+        "They set off at first light, with {kid3} giving regular weather reports that nobody had asked for. “Cold. Still cold. I can't feel my nose. My nose is back. Cold.”",
+        "By noon they were high up under the pass, and {kid1} began to notice things.",
+        "Thin white streamers of snow were running along the ground past their skis, like smoke. The top of the pass, clear an hour ago, now had a soft grey edge. And the wind had shifted until it was coming straight down from the gap they were climbing towards.",
+        "“We're nearly there,” said {kid2}, leaning on both poles. “It's half an hour to the top. Then it's all downhill.”",
+        "“Sauna,” said {kid3} from inside a scarf. It was the entire argument.",
+        "{kid1} looked at Aunt Karin. Aunt Karin looked at the horizon and kept her mouth shut.",
+        "It was the grey edge that decided it. If the weather closed in while they were on top, they would be finding their way down an unknown slope in a whiteout, when you cannot tell the snow from the sky. Behind them the valley was still clear, and their own tracks led all the way back to a hut with a stove.",
+        "There is a saying in the Swedish mountains, and it was printed at the bottom of the rules by the hut door. It is no shame to turn back.",
+        "“We're going back,” said {kid1}.",
+        "{kid2} stared. “We can see the top!”",
+        "“I know. That's why I don't like it. An hour ago you could see it better. If I'm wrong, we lose a sauna. If I'm right and we keep going anyway, we lose a lot more than that. Turn around. I'll go last.”",
+        "{kid3} mourned the sauna aloud for the first two kilometres. But when {kid2} looked back from the valley floor, the pass was gone. There was a grey wall where it had been.",
+        "They reached the hut with snow blowing flat across the valley. {kid2} chopped wood until there was enough for two nights and for the next people as well. {kid3} hauled water up through the hole in the river ice, and half a bucket went down one boot on the way back. The stove roared, and they ate macaroni from the pot.",
+        "“That was a proper call,” said Aunt Karin, breaking a bar of chocolate into four. She gave {kid1} the biggest piece.",
+        "Some time after nine the wind dropped, all at once, as if somebody had shut a door. {kid3} went out to check the weather one last time and came back in without a word, pulling at everyone's sleeves.",
+        "The storm had scrubbed the sky clean. From one side of the valley to the other hung a curtain of green light, rippling slowly. It brightened and faded and folded over on itself without making any sound.",
+        "It was [norrsken], the northern lights. They happen when tiny particles thrown out by the sun reach the earth and strike the air about a hundred kilometres up, and the air glows. The Sámi, the people who have lived in these mountains for thousands of years, have long taught that you should be quiet and respectful beneath the lights, and never whistle or wave at them. Standing under them, that seemed like plain good sense.",
+        "So they stood in the snow in their unlaced boots and watched without talking. Even {kid3} had no report to make.",
+        "“We wouldn't have seen this from inside a sauna,” {kid2} said after a long time.",
+        "{kid1} did not answer. The lights went on above the pass, which was clear now, and would still be there in the morning."
+      ],
+      "words": [
+        {
+          "sv": "norrsken",
+          "en": "northern lights",
+          "sayIt": "NOR-shen"
+        },
+        {
+          "sv": "stuga",
+          "en": "cabin",
+          "sayIt": "STOO-gah"
+        },
+        {
+          "sv": "fjäll",
+          "en": "a bare northern mountain",
+          "sayIt": "fyell"
+        }
+      ]
+    }
+  ]
+}
