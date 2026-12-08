@@ -53,6 +53,34 @@ function showArt(img, wrap, story) {
   else if (img.complete && img.naturalWidth) img.onload();
 }
 
+// Two more pictures sit inside the reading, after the first third and the second.
+function inlinePlate(story, index) {
+  const figure = document.createElement('figure');
+  figure.className = 'story-plate-wrap';
+  figure.hidden = true;
+  const img = document.createElement('img');
+  img.className = 'story-plate';
+  img.alt = `Illustration: ${story.title}`;
+  img.hidden = true;
+  img.onload = () => {
+    img.hidden = false;
+    figure.hidden = false;
+  };
+  img.onerror = () => figure.remove();
+  img.src = `art/${story.id}-${index}.jpg`;
+  figure.append(img);
+  return figure;
+}
+
+function plateSpots(count) {
+  const spots = new Map();
+  [Math.floor(count / 3), Math.floor((2 * count) / 3)].forEach((after, i) => {
+    const at = Math.min(Math.max(after, 1), count - 2);
+    if (!spots.has(at)) spots.set(at, i + 2);
+  });
+  return spots;
+}
+
 function showHome() {
   $('tonight-drawer').textContent = tonight ? `Ikväll: ${DRAWERS[tonight.drawer]}` : 'Ikväll';
   const names = store.getNames();
@@ -137,7 +165,9 @@ function showStory() {
 
   const body = $('story-body');
   body.replaceChildren();
-  for (const segments of renderStory(reading, castNames(store.getNames(), store.getLead(), tonightIndex))) {
+  const paragraphs = renderStory(reading, castNames(store.getNames(), store.getLead(), tonightIndex));
+  const spots = plateSpots(paragraphs.length);
+  paragraphs.forEach((segments, i) => {
     const p = document.createElement('p');
     for (const seg of segments) {
       if (seg.type === 'word') {
@@ -154,7 +184,8 @@ function showStory() {
       }
     }
     body.append(p);
-  }
+    if (spots.has(i)) body.append(inlinePlate(reading, spots.get(i)));
+  });
 
   const moment = wordMoment(reading);
   $('story-word-moment').textContent = isTonight ? moment : moment.replace(/^Tonight's word/, 'The word');

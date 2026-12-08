@@ -135,6 +135,7 @@ a { color: var(--amber); }
   margin: 0 auto 1rem;
 }
 .story-plate-wrap { margin: 0 0 1.25rem; }
+.story .story-plate-wrap { margin: 1.75rem 0; }
 .story-plate {
   display: block;
   width: 100%;
