@@ -14,7 +14,7 @@ const DRAWERS = {
   food: 'Food',
 };
 
-const SCREENS = ['home', 'story', 'passport', 'settings'];
+const SCREENS = ['home', 'story', 'stories', 'passport', 'settings'];
 const $ = (id) => document.getElementById(id);
 
 let stories = [];
@@ -32,11 +32,33 @@ function pickTonight() {
 
 // ---------- screens ----------
 
+function showArt(img, wrap, story) {
+  if (!img || !story) return;
+  img.alt = `Illustration: ${story.title}`;
+  img.hidden = true;
+  if (wrap) wrap.hidden = true;
+  img.onload = () => {
+    img.hidden = false;
+    if (wrap) wrap.hidden = false;
+    // SVG ignores the hidden property. The attribute is what the stylesheet matches.
+    if (img.id === 'home-art') $('home-scene')?.setAttribute('hidden', '');
+  };
+  img.onerror = () => {
+    img.hidden = true;
+    if (wrap) wrap.hidden = true;
+    if (img.id === 'home-art') $('home-scene')?.removeAttribute('hidden');
+  };
+  const next = `art/${story.id}.jpg`;
+  if (img.getAttribute('src') !== next) img.src = next;
+  else if (img.complete && img.naturalWidth) img.onload();
+}
+
 function showHome() {
   $('tonight-drawer').textContent = tonight ? `Ikväll: ${DRAWERS[tonight.drawer]}` : 'Ikväll';
   const names = store.getNames();
   $('names-nudge').hidden = Boolean(names.kid1 || names.kid2 || names.kid3);
   $('read-btn').hidden = !tonight;
+  if (tonight) showArt($('home-art'), null, tonight);
   showLeadPicker(names);
 }
 
@@ -56,15 +78,66 @@ function showLeadPicker(names) {
   $('lead-picker').hidden = !tonight;
 }
 
+function storyFromHash() {
+  const id = location.hash.slice(1).split('/')[1];
+  if (!id) return tonight;
+  return stories.find((story) => story.id === id) || tonight;
+}
+
+function showStories() {
+  const root = $('story-index');
+  if (!stories.length || root.dataset.built === String(stories.length)) return;
+  root.replaceChildren();
+  for (const [key, label] of Object.entries(DRAWERS)) {
+    const group = stories.filter((story) => story.drawer === key);
+    if (!group.length) continue;
+    const section = document.createElement('section');
+    section.className = 'drawer-block';
+    const heading = document.createElement('h2');
+    heading.textContent = label;
+    const list = document.createElement('div');
+    list.className = 'story-index';
+    for (const story of group) {
+      const link = document.createElement('a');
+      link.className = 'story-link';
+      link.href = `#story/${story.id}`;
+      const img = document.createElement('img');
+      img.src = `art/${story.id}.jpg`;
+      img.alt = '';
+      img.loading = 'lazy';
+      img.width = 168;
+      img.height = 112;
+      const title = document.createElement('span');
+      title.textContent = story.title;
+      link.append(img, title);
+      list.append(link);
+    }
+    section.append(heading, list);
+    root.append(section);
+  }
+  root.dataset.built = String(stories.length);
+}
+
 function showStory() {
-  if (!tonight) return;
+  const reading = storyFromHash();
+  if (!reading) return;
   closeWordCard();
-  $('story-drawer').textContent = DRAWERS[tonight.drawer];
-  $('story-title').textContent = tonight.title;
+  const fromLibrary = location.hash.includes('/');
+  const back = $('story-back');
+  back.href = fromLibrary ? '#stories' : '#home';
+  back.textContent = fromLibrary ? '‹ Stories' : '‹ Home';
+  back.setAttribute('aria-label', fromLibrary ? 'Back to all stories' : 'Back to home');
+  $('story-drawer').textContent = DRAWERS[reading.drawer];
+  $('story-title').textContent = reading.title;
+  showArt($('story-image'), $('story-art'), reading);
+
+  const isTonight = reading.id === tonight?.id;
+  $('done-btn').hidden = !isTonight;
+  $('done-caption').hidden = !isTonight;
 
   const body = $('story-body');
   body.replaceChildren();
-  for (const segments of renderStory(tonight, castNames(store.getNames(), store.getLead(), tonightIndex))) {
+  for (const segments of renderStory(reading, castNames(store.getNames(), store.getLead(), tonightIndex))) {
     const p = document.createElement('p');
     for (const seg of segments) {
       if (seg.type === 'word') {
@@ -83,7 +156,8 @@ function showStory() {
     body.append(p);
   }
 
-  $('story-word-moment').textContent = wordMoment(tonight);
+  const moment = wordMoment(reading);
+  $('story-word-moment').textContent = isTonight ? moment : moment.replace(/^Tonight's word/, 'The word');
   $('story-godnatt').textContent = GODNATT;
 }
 
@@ -144,12 +218,12 @@ function showVoiceStatus() {
     : '';
 }
 
-const SHOW = { home: showHome, story: showStory, passport: showPassport, settings: showSettings };
+const SHOW = { home: showHome, story: showStory, stories: showStories, passport: showPassport, settings: showSettings };
 
 // The address bar's #hash decides which screen shows, so the back button works.
 function route() {
-  let name = location.hash.slice(1);
-  if (!SCREENS.includes(name) || (name === 'story' && !tonight)) name = 'home';
+  let name = location.hash.slice(1).split('/')[0];
+  if (!SCREENS.includes(name) || (name === 'story' && !storyFromHash())) name = 'home';
   if (name !== 'story') closeWordCard();
   speech.silence(); // never keep talking after leaving a screen
   SHOW[name]();

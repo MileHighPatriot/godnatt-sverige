@@ -7,7 +7,7 @@ const sw = readFileSync(new URL('sw.js', root), 'utf8');
 const listed = [...sw.match(/const SHELL = \[([\s\S]*?)\];/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
 
 const shipped = ['index.html', 'manifest.webmanifest'];
-for (const dir of ['css', 'js', 'data', 'fonts', 'icons']) {
+for (const dir of ['css', 'js', 'data', 'fonts', 'icons', 'art']) {
   for (const file of readdirSync(new URL(dir + '/', root))) {
     if (!file.startsWith('.')) shipped.push(`${dir}/${file}`);
   }

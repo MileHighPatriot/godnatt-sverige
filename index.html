@@ -26,7 +26,8 @@
 
     <!-- HOME -->
     <section id="screen-home" class="screen" hidden>
-      <svg class="scene" viewBox="0 0 320 170" role="img" aria-label="A red cottage in the snow at night">
+      <img class="story-plate" id="home-art" alt="" hidden>
+      <svg class="scene" id="home-scene" viewBox="0 0 320 170" role="img" aria-label="A red cottage in the snow at night">
         <circle cx="258" cy="38" r="17" fill="#F4F1EA" opacity=".9"/>
         <circle cx="265" cy="33" r="15" fill="#1B2440"/>
         <g fill="#F4F1EA" opacity=".7">
@@ -67,6 +68,7 @@
       </p>
 
       <nav class="home-nav" aria-label="More">
+        <a class="btn btn-quiet span-2" href="#stories">All stories</a>
         <a class="btn btn-quiet" href="#passport">Passport</a>
         <a class="btn btn-quiet" href="#settings">Settings</a>
       </nav>
@@ -75,17 +77,30 @@
     <!-- STORY -->
     <section id="screen-story" class="screen" hidden>
       <header class="bar">
-        <a class="back" href="#home" aria-label="Back to home">‹ Home</a>
+        <a class="back" id="story-back" href="#home" aria-label="Back to home">‹ Home</a>
         <span class="bar-label" id="story-drawer"></span>
       </header>
       <h1 id="story-title" tabindex="-1"></h1>
+      <figure class="story-plate-wrap" id="story-art" hidden>
+        <img class="story-plate" id="story-image" alt="">
+      </figure>
       <article id="story-body" class="story"></article>
       <div class="ending">
         <p class="word-moment" id="story-word-moment"></p>
         <p class="godnatt" id="story-godnatt"></p>
         <button class="btn btn-primary" id="done-btn" type="button">Done</button>
-        <p class="btn-caption">Stamps tonight's page in the passport</p>
+        <p class="btn-caption" id="done-caption">Stamps tonight's page in the passport</p>
       </div>
+    </section>
+
+    <!-- ALL STORIES -->
+    <section id="screen-stories" class="screen" hidden>
+      <header class="bar">
+        <a class="back" href="#home" aria-label="Back to home">‹ Home</a>
+      </header>
+      <h1 id="stories-title" tabindex="-1">All stories</h1>
+      <p class="hook">Every story, with its picture.</p>
+      <div id="story-index"></div>
     </section>
 
     <!-- PASSPORT -->
