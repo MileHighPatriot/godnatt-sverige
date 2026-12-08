@@ -51,6 +51,17 @@
       <a class="btn btn-primary" id="read-btn" href="#story">Läs för oss</a>
       <p class="btn-caption">Read to us</p>
 
+      <div class="lead-picker" id="lead-picker" role="group" aria-labelledby="lead-title" hidden>
+        <p class="lead-title" id="lead-title">Main character</p>
+        <div class="lead-row">
+          <button class="chip" id="lead-kid1" type="button" aria-pressed="true">Kid 1</button>
+          <button class="chip" id="lead-kid2" type="button" aria-pressed="false">Kid 2</button>
+          <button class="chip" id="lead-kid3" type="button" aria-pressed="false">Kid 3</button>
+          <button class="chip" id="lead-turns" type="button" aria-pressed="false">Take turns</button>
+        </div>
+        <p class="hint" id="lead-note" aria-live="polite"></p>
+      </div>
+
       <p class="nudge" id="names-nudge" hidden>
         <a href="#settings">Add the kids' names</a> so the story is about them.
       </p>

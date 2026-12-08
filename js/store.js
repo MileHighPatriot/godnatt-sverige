@@ -4,6 +4,7 @@
 const KEYS = {
   names: 'godnatt.names',
   passport: 'godnatt.passport',
+  lead: 'godnatt.lead',
 };
 
 function read(key, fallback) {
@@ -56,4 +57,14 @@ export function addStamp(story, date) {
     title: story.title,
   });
   return write(KEYS.passport, list);
+}
+
+// Which child is the main character: 'kid1', 'kid2', 'kid3' or 'turns'.
+export function getLead() {
+  const lead = read(KEYS.lead, 'kid1');
+  return ['kid1', 'kid2', 'kid3', 'turns'].includes(lead) ? lead : 'kid1';
+}
+
+export function saveLead(lead) {
+  return write(KEYS.lead, lead);
 }

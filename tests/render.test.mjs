@@ -54,4 +54,22 @@ console.log('  ' + fillSlots(stories[0].text[2], CASES['kid2 blank'], stories[0]
 console.log('Sample, all blank:');
 console.log('  ' + fillSlots(stories[0].text[0], CASES['all blank'], stories[0].roles));
 
-process.exit(failed ? 1 : 0);
+
+// ---- main character: any child can take the lead part ----
+{
+  const { castNames, leadSlot } = await import('../js/render.js');
+  const eq = (a, b, label) => {
+    const ok = JSON.stringify(a) === JSON.stringify(b);
+    console.log(`${ok ? 'PASS' : 'FAIL'}  ${label}`);
+    if (!ok) process.exitCode = 1;
+  };
+  const N = { kid1: 'Astrid', kid2: 'Nils', kid3: 'Sigge' };
+  eq(castNames(N, 'kid1'), N, 'lead kid1 changes nothing');
+  eq(castNames(N, 'kid2'), { kid1: 'Nils', kid2: 'Astrid', kid3: 'Sigge' }, 'lead kid2 takes the main part');
+  eq(castNames(N, 'kid3'), { kid1: 'Sigge', kid2: 'Astrid', kid3: 'Nils' }, 'lead kid3 takes the main part');
+  eq([0, 1, 2, 3].map((n) => leadSlot('turns', n)), ['kid1', 'kid2', 'kid3', 'kid1'], 'taking turns moves on each night');
+  eq(castNames(N, 'nonsense'), N, 'unknown setting falls back to kid1');
+  eq(castNames({ kid1: 'Astrid', kid2: '', kid3: 'Sigge' }, 'kid2').kid1, '', 'a blank lead stays blank so the role is used');
+}
+
+process.exit(failed || process.exitCode ? 1 : 0);

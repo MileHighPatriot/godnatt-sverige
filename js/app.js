@@ -1,5 +1,5 @@
 import { nightDate, nightIndex, dateKey, storyForNight } from './rotation.js';
-import { renderStory, wordMoment, GODNATT } from './render.js';
+import { renderStory, wordMoment, castNames, leadSlot, LEADS, GODNATT } from './render.js';
 import * as store from './store.js';
 import * as speech from './speech.js';
 
@@ -20,12 +20,14 @@ const $ = (id) => document.getElementById(id);
 let stories = [];
 let tonight = null; // tonight's story
 let tonightKey = ''; // tonight's date, e.g. "2026-12-07"
+let tonightIndex = 0; // nights since the first night, used for taking turns
 let newStampKey = ''; // which stamp to highlight after Done
 
 function pickTonight() {
   const night = nightDate();
   tonightKey = dateKey(night);
-  tonight = stories.length ? storyForNight(stories, nightIndex(night)) : null;
+  tonightIndex = nightIndex(night);
+  tonight = stories.length ? storyForNight(stories, tonightIndex) : null;
 }
 
 // ---------- screens ----------
@@ -35,6 +37,23 @@ function showHome() {
   const names = store.getNames();
   $('names-nudge').hidden = Boolean(names.kid1 || names.kid2 || names.kid3);
   $('read-btn').hidden = !tonight;
+  showLeadPicker(names);
+}
+
+// The row of buttons on the home screen for choosing tonight's main character.
+function showLeadPicker(names) {
+  if (!$('lead-picker')) return; // an older saved page without the picker
+  const lead = store.getLead();
+  const tonightSlot = leadSlot(lead, tonightIndex);
+  LEADS.forEach((slot, i) => {
+    const b = $(`lead-${slot}`);
+    b.textContent = names[slot] || `Kid ${i + 1}`;
+    b.setAttribute('aria-pressed', String(lead === slot));
+  });
+  $('lead-turns').setAttribute('aria-pressed', String(lead === 'turns'));
+  const who = names[tonightSlot] || `Kid ${LEADS.indexOf(tonightSlot) + 1}`;
+  $('lead-note').textContent = lead === 'turns' ? `Tonight it is ${who}'s turn.` : '';
+  $('lead-picker').hidden = !tonight;
 }
 
 function showStory() {
@@ -45,7 +64,7 @@ function showStory() {
 
   const body = $('story-body');
   body.replaceChildren();
-  for (const segments of renderStory(tonight, store.getNames())) {
+  for (const segments of renderStory(tonight, castNames(store.getNames(), store.getLead(), tonightIndex))) {
     const p = document.createElement('p');
     for (const seg of segments) {
       if (seg.type === 'word') {
@@ -191,6 +210,13 @@ $('done-btn').addEventListener('click', () => {
   newStampKey = `${tonight.id}|${tonightKey}`;
   location.hash = '#passport';
 });
+
+for (const lead of [...LEADS, 'turns']) {
+  $(`lead-${lead}`)?.addEventListener('click', () => {
+    store.saveLead(lead);
+    showLeadPicker(store.getNames());
+  });
+}
 
 $('names-form').addEventListener('submit', (event) => {
   event.preventDefault();

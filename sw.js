@@ -2,7 +2,10 @@
 // It sits between the app and the network, so it can answer requests from a
 // saved copy when the phone is offline.
 
-const CACHE = 'godnatt-v1';
+// Raise this number whenever the page and its scripts change together. A new
+// name makes the browser save a complete fresh set before switching over, so
+// a phone never runs a new script against an old page.
+const CACHE = 'godnatt-v2';
 
 // Everything the app needs to run with no network. tests/precache.test.mjs
 // fails if a file is added to the project but left off this list.

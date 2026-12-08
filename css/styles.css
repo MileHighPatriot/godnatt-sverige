@@ -339,3 +339,21 @@ h2 {
 }
 .hint { margin: .25rem 0 0; color: var(--birch); font-size: .95rem; }
 .voice-settings .btn { width: 100%; margin-top: 1.25rem; }
+
+/* Main character picker on the home screen */
+.lead-picker { margin: 1.5rem 0 0; text-align: center; }
+.lead-title { margin: 0 0 .5rem; color: var(--birch); font-size: .95rem; letter-spacing: .04em; text-transform: uppercase; }
+.lead-row { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.chip {
+  min-height: 2.75rem;
+  padding: .4rem 1rem;
+  border: 2px solid var(--birch);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--snow);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.chip[aria-pressed="true"] { background: var(--amber); border-color: var(--amber); color: var(--night); }
+.chip:focus-visible { outline: 3px solid var(--snow); outline-offset: 2px; }

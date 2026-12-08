@@ -48,3 +48,20 @@ export function wordMoment(story) {
 }
 
 export const GODNATT = 'Godnatt, sov gott.';
+
+// Who is the main character tonight? The stories give the lead part to the
+// {kid1} slot, so to put another child in the lead we hand that child's name
+// to kid1 and move the other two into kid2 and kid3, in their usual order.
+// lead is 'kid1', 'kid2', 'kid3' or 'turns' (a different child each night).
+export const LEADS = ['kid1', 'kid2', 'kid3'];
+
+export function leadSlot(lead, nightIndex = 0) {
+  if (lead === 'turns') return LEADS[((nightIndex % 3) + 3) % 3];
+  return LEADS.includes(lead) ? lead : 'kid1';
+}
+
+export function castNames(names, lead, nightIndex = 0) {
+  const first = leadSlot(lead, nightIndex);
+  const [second, third] = LEADS.filter((slot) => slot !== first);
+  return { kid1: names[first] || '', kid2: names[second] || '', kid3: names[third] || '' };
+}
